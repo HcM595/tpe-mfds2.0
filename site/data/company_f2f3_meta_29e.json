@@ -1,45 +1,45 @@
 {
   "version": "2.9E",
-  "generated_at_taipei": "2026-11-28T03:31:40+08:00",
-  "valuation_stocks": 1983,
+  "generated_at_taipei": "2026-12-01T07:27:37+08:00",
+  "valuation_stocks": 1984,
   "valuation_peer_comparable": 1539,
   "governance_stocks": 1991,
-  "chair_ceo_concurrent_count": 441,
+  "chair_ceo_concurrent_count": 442,
   "sources": {
     "上市_valuation": {
       "status": "ok",
       "rows": 1088,
-      "source_sha256": "52dad9ee229bdff6956d4be19d81a72df7c624390c90e3d3d1487ae0f4954d51",
+      "source_sha256": "274cebc369e87d40015225e0511181b6137549445d9698b3e663d7c9ff93a0d3",
       "source_url": "https://openapi.twse.com.tw/v1/exchangeReport/BWIBBU_ALL",
       "source_dates": [
-        "2026-11-26"
+        "2026-11-30"
       ]
     },
     "上櫃_valuation": {
       "status": "ok",
-      "rows": 895,
-      "source_sha256": "6b1f41d1e8a8bb2083c4cf753e2c4b1cd5d7242a38ea71ef0f3c7715a7672c31",
+      "rows": 896,
+      "source_sha256": "ca983331fe3aced20cb0e700e091ca2f0b1c3b864c4a3f80886a31dffc9f5aa4",
       "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_peratio_analysis",
       "source_dates": [
-        "2026-11-27"
+        "2026-11-30"
       ]
     },
     "上市_governance": {
       "status": "ok",
       "rows": 1092,
-      "source_sha256": "4025794931aa9ad37b4e1b3272d1c1d4e6f993d3af45b78c9d98660a650abaeb",
+      "source_sha256": "b76e20657d6ec7cfd7f180129dee0fac19f37367ed61988c8dca7995ca8403c2",
       "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap33_L",
       "source_dates": [
-        "2026-11-26"
+        "2026-11-30"
       ]
     },
     "上櫃_governance": {
       "status": "ok",
       "rows": 899,
-      "source_sha256": "664f939f2656df8d399cf99b490b6733706feedc1b09735735819ff3db68b060",
+      "source_sha256": "d2885eecfaadc8b1da53eb899c97270f36e372f1eb7dca8c67f015608fe76da4",
       "source_url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap33_O",
       "source_dates": [
-        "2026-11-27"
+        "2026-11-30"
       ]
     }
   },

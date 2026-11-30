@@ -1,10 +1,10 @@
 {
   "version": "2.8I",
-  "generated_at_taipei": "2026-11-28T03:29:57+08:00",
+  "generated_at_taipei": "2026-12-01T07:26:32+08:00",
   "observations": 568,
   "checked": 15,
-  "fresh_success": 12,
-  "fresh_ytd_unit_period_aligned": 12,
+  "fresh_success": 2,
+  "fresh_ytd_unit_period_aligned": 2,
   "income_report_ytd": "從MOPS第6欄提取當年年初累計本期淨利；第2欄為單季，不混用",
   "amount_unit": "只有逐股MOPS原始表有唯一明確新台幣仟元標頭時才核實",
   "per_stock": {
@@ -14,71 +14,61 @@
       "period_aligned": true
     },
     "3533": {
-      "status": "ok",
-      "income_unit_verified": true,
-      "period_aligned": true
+      "status": "stale_backup",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
     "2345": {
-      "status": "ok",
-      "income_unit_verified": true,
-      "period_aligned": true
+      "status": "stale_backup",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
     "2330": {
       "status": "stale_backup",
-      "reason": "<urlopen error [Errno 111] Connection refused>"
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
     "2308": {
-      "status": "ok",
-      "income_unit_verified": true,
-      "period_aligned": true
+      "status": "stale_backup",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
     "2102": {
       "status": "stale_backup",
-      "reason": "<urlopen error [Errno 111] Connection refused>"
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
     "2103": {
+      "status": "ok",
+      "income_unit_verified": true,
+      "period_aligned": true
+    },
+    "2201": {
+      "status": "stale_backup",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
+    },
+    "2204": {
       "status": "stale_backup",
       "reason": "<urlopen error timed out>"
     },
-    "2104": {
-      "status": "ok",
-      "income_unit_verified": true,
-      "period_aligned": true
+    "2206": {
+      "status": "stale_backup",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
-    "2105": {
-      "status": "ok",
-      "income_unit_verified": true,
-      "period_aligned": true
+    "2208": {
+      "status": "stale_backup",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
-    "2106": {
-      "status": "ok",
-      "income_unit_verified": true,
-      "period_aligned": true
+    "2211": {
+      "status": "stale_backup",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
-    "2107": {
-      "status": "ok",
-      "income_unit_verified": true,
-      "period_aligned": true
+    "2221": {
+      "status": "stale_backup",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
-    "2108": {
-      "status": "ok",
-      "income_unit_verified": true,
-      "period_aligned": true
+    "2227": {
+      "status": "stale_backup",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
-    "2109": {
-      "status": "ok",
-      "income_unit_verified": true,
-      "period_aligned": true
-    },
-    "2114": {
-      "status": "ok",
-      "income_unit_verified": true,
-      "period_aligned": true
-    },
-    "2115": {
-      "status": "ok",
-      "income_unit_verified": true,
-      "period_aligned": true
+    "2228": {
+      "status": "stale_backup",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
     "1101": {
       "status": "not_checked_this_run"
@@ -773,25 +763,28 @@
     "2101": {
       "status": "not_checked_this_run"
     },
-    "2201": {
+    "2104": {
       "status": "not_checked_this_run"
     },
-    "2204": {
+    "2105": {
       "status": "not_checked_this_run"
     },
-    "2206": {
+    "2106": {
       "status": "not_checked_this_run"
     },
-    "2208": {
+    "2107": {
       "status": "not_checked_this_run"
     },
-    "2211": {
+    "2108": {
       "status": "not_checked_this_run"
     },
-    "2227": {
+    "2109": {
       "status": "not_checked_this_run"
     },
-    "2228": {
+    "2114": {
+      "status": "not_checked_this_run"
+    },
+    "2115": {
       "status": "not_checked_this_run"
     },
     "2231": {
@@ -1575,9 +1568,6 @@
       "status": "not_checked_this_run"
     },
     "2073": {
-      "status": "not_checked_this_run"
-    },
-    "2221": {
       "status": "not_checked_this_run"
     },
     "2230": {

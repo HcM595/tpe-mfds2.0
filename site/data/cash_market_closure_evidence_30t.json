@@ -1,6 +1,6 @@
 {
   "version": "3.0T",
-  "generated_at_utc": "2026-11-27T19:29:04.946730Z",
+  "generated_at_utc": "2026-11-30T23:25:17.563672Z",
   "date": "2026-10-23",
   "status": "source_listing_research_pending_original_notices",
   "sources": {
@@ -9,8 +9,8 @@
       "official_source_url": "https://investoredu.twse.com.tw/pages/TWSE_HotNews.aspx",
       "last_fetch_url": "https://investoredu.twse.com.tw/pages/TWSE_HotNews.aspx",
       "status": "official_index_only_no_event",
-      "source_file": "cash_market_closure_sources_30t/twse_eaa233cef6e0a3849ea9fc59173dcee10912a31d442aacd6dabb8c928b5f2290.html",
-      "source_sha256": "eaa233cef6e0a3849ea9fc59173dcee10912a31d442aacd6dabb8c928b5f2290",
+      "source_file": "cash_market_closure_sources_30t/twse_8537df8df87135d1c62162b201819c6f40162b00dd6dfa0bef051337a26c54a0.html",
+      "source_sha256": "8537df8df87135d1c62162b201819c6f40162b00dd6dfa0bef051337a26c54a0",
       "source_validation": {
         "authority_tokens_present": true,
         "date_token_present": false,
@@ -31,8 +31,8 @@
       "official_source_url": "https://www.tpex.org.tw/zh-tw/announce/market/announce.html",
       "last_fetch_url": "https://www.tpex.org.tw/zh-tw/announce/market/announce.html",
       "status": "official_index_only_no_event",
-      "source_file": "cash_market_closure_sources_30t/tpex_bdc1c0ea325609993d8370d1095c2faa75e41833023c9747d7b73f785f5864b6.html",
-      "source_sha256": "bdc1c0ea325609993d8370d1095c2faa75e41833023c9747d7b73f785f5864b6",
+      "source_file": "cash_market_closure_sources_30t/tpex_7a2df2a4f3f1deedaa21771652c105b847dee0dd2a1392ce329a3d2c2ac6099e.html",
+      "source_sha256": "7a2df2a4f3f1deedaa21771652c105b847dee0dd2a1392ce329a3d2c2ac6099e",
       "source_validation": {
         "authority_tokens_present": true,
         "date_token_present": false,

@@ -1,22 +1,22 @@
 {
   "version": "2.8H.1",
-  "generated_at_taipei": "2026-11-28T03:29:31+08:00",
+  "generated_at_taipei": "2026-12-01T07:26:10+08:00",
   "focus_stocks": [
     "8064",
     "3533",
     "2345",
     "2330",
     "2308",
-    "2104",
-    "2105",
-    "2106",
-    "2107",
-    "2108",
-    "2109",
-    "2114",
-    "2115",
-    "2201",
-    "2204"
+    "2206",
+    "2208",
+    "2211",
+    "2221",
+    "2227",
+    "2228",
+    "2230",
+    "2231",
+    "2233",
+    "2235"
   ],
   "priority_stocks": [
     "8064",
@@ -29,83 +29,70 @@
   "general_business_income_universe": 1945,
   "observations": 623,
   "unit_verified_observations": 623,
-  "fresh_unit_verified": 15,
-  "fresh_observations": 15,
+  "fresh_unit_verified": 2,
+  "fresh_observations": 2,
   "per_stock": {
     "8064": {
-      "status": "ok",
-      "report_period": "2026Q3",
-      "sha256": "c200af03f23663094bf55ab1eb720917774eb885d4b156070daf963f3df5718b"
+      "status": "stale_backup",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
     "3533": {
-      "status": "ok",
-      "report_period": "2026Q3",
-      "sha256": "c782d97dd6b5c6fbcda509461b932214e3f2a5ea3fd0dd5737d91da364b64cb7"
+      "status": "stale_backup",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
     "2345": {
-      "status": "ok",
-      "report_period": "2026Q3",
-      "sha256": "01a42ba9f55bd1b2e3e0cd28911489d6c70b626bc7cfcda432af5ac701e284e8"
+      "status": "stale_backup",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
     "2330": {
-      "status": "ok",
-      "report_period": "2026Q3",
-      "sha256": "fe99a1a72010b286e00a570c6a2f58787bb18d2cf058b50aab8834714be4c23a"
+      "status": "stale_backup",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
     "2308": {
-      "status": "ok",
-      "report_period": "2026Q3",
-      "sha256": "19d3267ea0e5b1cece1ad15e247a17eb5874e5635d5e2ba605e8ed60036f622f"
+      "status": "stale_backup",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
-    "2104": {
-      "status": "ok",
-      "report_period": "2026Q3",
-      "sha256": "221dd6ef92370a5ca41e252a0558d90fd27009cf2d64fc23788006e5d379e1a7"
+    "2206": {
+      "status": "stale_backup",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
-    "2105": {
-      "status": "ok",
-      "report_period": "2026Q3",
-      "sha256": "69dd1106b80900fa30db04d516ee09d651367530136585c6be2748531de21586"
+    "2208": {
+      "status": "stale_backup",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
-    "2106": {
+    "2211": {
       "status": "ok",
       "report_period": "2026Q3",
-      "sha256": "2858f86f63ce17f37597100327eb698f79384c7c5ee06ddeeb84fd164c864331"
+      "sha256": "95b722c6aacf5c12949cdb1d665a344e599c3030927b19fb9f640a62467ae2a7"
     },
-    "2107": {
-      "status": "ok",
-      "report_period": "2026Q3",
-      "sha256": "b2b26b6373074a187d0312c40071238a307b3842c516dc8fcd9b0658bd059533"
+    "2221": {
+      "status": "stale_backup",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
-    "2108": {
-      "status": "ok",
-      "report_period": "2026Q3",
-      "sha256": "a3d4e693f110b7b6bdf70f10e60fe141f790a2abd85df1774f068c2f941bb1e5"
+    "2227": {
+      "status": "stale_backup",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
-    "2109": {
-      "status": "ok",
-      "report_period": "2026Q3",
-      "sha256": "50824b7933b4c4ce1790ca5d4fccffed7a7e94a2b84deb3f386f32787e13dab9"
+    "2228": {
+      "status": "stale_backup",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
-    "2114": {
-      "status": "ok",
-      "report_period": "2026Q3",
-      "sha256": "3978b334fd79714ce559c437056598b139099efac29f975fd1e89e1b7ae61060"
+    "2230": {
+      "status": "stale_backup",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
-    "2115": {
+    "2231": {
       "status": "ok",
       "report_period": "2026Q3",
-      "sha256": "f402073ee1769fcaf5a9d77750afa3260aef2297eee2fe30ada9a5e07b038c75"
+      "sha256": "7142b31e0903302f436baa6d462fd64c316b84efe97d2638025d6e946b03fb67"
     },
-    "2201": {
-      "status": "ok",
-      "report_period": "2026Q3",
-      "sha256": "1db4c9c36a4ecf1ba46ac46f056222ef1b0538e9ee7c195f805df44305d3f4fd"
+    "2233": {
+      "status": "stale_backup",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
-    "2204": {
-      "status": "ok",
-      "report_period": "2026Q3",
-      "sha256": "7e6b5412b3269d25d89910c99b1a48cc6fc053c59076ff5aa50b3a0be4d567c2"
+    "2235": {
+      "status": "stale_backup",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
     "1101": {
       "status": "not_checked_this_run",
@@ -1187,45 +1174,45 @@
       "status": "not_checked_this_run",
       "report_period": "2026Q3"
     },
-    "2206": {
+    "2104": {
       "status": "not_checked_this_run",
-      "report_period": "2026Q2"
+      "report_period": "2026Q3"
     },
-    "2208": {
+    "2105": {
       "status": "not_checked_this_run",
-      "report_period": "2026Q2"
+      "report_period": "2026Q3"
     },
-    "2211": {
+    "2106": {
       "status": "not_checked_this_run",
-      "report_period": "2026Q2"
+      "report_period": "2026Q3"
     },
-    "2221": {
+    "2107": {
       "status": "not_checked_this_run",
-      "report_period": "2026Q2"
+      "report_period": "2026Q3"
     },
-    "2227": {
+    "2108": {
       "status": "not_checked_this_run",
-      "report_period": "2026Q2"
+      "report_period": "2026Q3"
     },
-    "2228": {
+    "2109": {
       "status": "not_checked_this_run",
-      "report_period": "2026Q2"
+      "report_period": "2026Q3"
     },
-    "2230": {
+    "2114": {
       "status": "not_checked_this_run",
-      "report_period": "2026Q2"
+      "report_period": "2026Q3"
     },
-    "2231": {
+    "2115": {
       "status": "not_checked_this_run",
-      "report_period": "2026Q2"
+      "report_period": "2026Q3"
     },
-    "2233": {
+    "2201": {
       "status": "not_checked_this_run",
-      "report_period": "2026Q2"
+      "report_period": "2026Q3"
     },
-    "2235": {
+    "2204": {
       "status": "not_checked_this_run",
-      "report_period": "2026Q2"
+      "report_period": "2026Q3"
     },
     "2236": {
       "status": "not_checked_this_run",
