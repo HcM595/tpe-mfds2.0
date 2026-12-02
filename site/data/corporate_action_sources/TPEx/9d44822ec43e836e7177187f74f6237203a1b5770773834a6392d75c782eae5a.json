@@ -1,0 +1,661 @@
+{
+  "version": "2.4E",
+  "market": "TPEx",
+  "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_exright_prepost",
+  "source_sha256": "9d44822ec43e836e7177187f74f6237203a1b5770773834a6392d75c782eae5a",
+  "first_seen_at_utc": "2026-12-02T08:00:12.681251Z",
+  "raw_json": "[\n{\"ExRrightsExDividendDate\":\"1151124\",\"SecuritiesCompanyCode\":\"00958B\",\"CompanyName\":\"永豐ESG銀行債15+\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"0.04200000\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151124\",\"SecuritiesCompanyCode\":\"00990B\",\"CompanyName\":\"國泰收益非投等債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"0.07700000\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151126\",\"SecuritiesCompanyCode\":\"6523\",\"CompanyName\":\"達爾膚\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"4.00000000\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151201\",\"SecuritiesCompanyCode\":\"00986B\",\"CompanyName\":\"FT金融債10+\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"0.02000000\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151201\",\"SecuritiesCompanyCode\":\"4735\",\"CompanyName\":\"豪展\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"0.50000000\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151202\",\"SecuritiesCompanyCode\":\"00950B\",\"CompanyName\":\"凱基A級公司債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"0.06300000\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151202\",\"SecuritiesCompanyCode\":\"00966B\",\"CompanyName\":\"統一ESG投等債15+\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"0.06800000\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151203\",\"SecuritiesCompanyCode\":\"00959B\",\"CompanyName\":\"大華投等美債15Y+\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"0.04800000\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151203\",\"SecuritiesCompanyCode\":\"00983B\",\"CompanyName\":\"大華優利美公債20\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"0.06300000\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151203\",\"SecuritiesCompanyCode\":\"00984B\",\"CompanyName\":\"大華優利美A債15\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"0.08100000\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151203\",\"SecuritiesCompanyCode\":\"6160\",\"CompanyName\":\"欣技\",\"ExRrightsExDividend\":\"除權\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.16060945\",\"SubscriptionPricePerShare\":\"10.00\",\"CashDividend\":\"0.00000000\",\"AllocatedForPublicUnderwriting\":\"1100000\",\"SubscribedByEmployees\":\"1650000\",\"SubscribedByExistingShareholders\":\"8250000\",\"SubscribedProRataInThousandShares\":\"120.45708866\"},\n{\"ExRrightsExDividendDate\":\"1151204\",\"SecuritiesCompanyCode\":\"4749\",\"CompanyName\":\"新應材\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"4.50000000\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151210\",\"SecuritiesCompanyCode\":\"6596\",\"CompanyName\":\"寬宏藝術\",\"ExRrightsExDividend\":\"除權\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.13157895\",\"SubscriptionPricePerShare\":\"註4\",\"CashDividend\":\"0.00000000\",\"AllocatedForPublicUnderwriting\":\"500000\",\"SubscribedByEmployees\":\"750000\",\"SubscribedByExistingShareholders\":\"3750000\",\"SubscribedProRataInThousandShares\":\"98.68421053\"},\n{\"ExRrightsExDividendDate\":\"1151210\",\"SecuritiesCompanyCode\":\"7715\",\"CompanyName\":\"裕山\",\"ExRrightsExDividend\":\"除權\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.30391442\",\"SubscriptionPricePerShare\":\"註4\",\"CashDividend\":\"0.00000000\",\"AllocatedForPublicUnderwriting\":\"1000000\",\"SubscribedByEmployees\":\"1000000\",\"SubscribedByExistingShareholders\":\"8000000\",\"SubscribedProRataInThousandShares\":\"243.13153416\"},\n{\"ExRrightsExDividendDate\":\"1151210\",\"SecuritiesCompanyCode\":\"8942\",\"CompanyName\":\"森鉅\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"1.00000000\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151211\",\"SecuritiesCompanyCode\":\"6725\",\"CompanyName\":\"矽科宏晟\",\"ExRrightsExDividend\":\"除權\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.06733100\",\"SubscriptionPricePerShare\":\"註4\",\"CashDividend\":\"0.00000000\",\"AllocatedForPublicUnderwriting\":\"250000\",\"SubscribedByEmployees\":\"375000\",\"SubscribedByExistingShareholders\":\"1875000\",\"SubscribedProRataInThousandShares\":\"50.49824939\"},\n{\"ExRrightsExDividendDate\":\"1151215\",\"SecuritiesCompanyCode\":\"00942B\",\"CompanyName\":\"台新美A公司債20+\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151215\",\"SecuritiesCompanyCode\":\"00970B\",\"CompanyName\":\"台新BBB投等債20+\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151215\",\"SecuritiesCompanyCode\":\"00980B\",\"CompanyName\":\"台新特選IG債10+\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151215\",\"SecuritiesCompanyCode\":\"00989B\",\"CompanyName\":\"台新美國非投等債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151215\",\"SecuritiesCompanyCode\":\"8299\",\"CompanyName\":\"群聯\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"60.47193016\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151216\",\"SecuritiesCompanyCode\":\"00687B\",\"CompanyName\":\"國泰20年美債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151216\",\"SecuritiesCompanyCode\":\"00740B\",\"CompanyName\":\"富邦全球投等債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151216\",\"SecuritiesCompanyCode\":\"00741B\",\"CompanyName\":\"富邦全球非投等債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151216\",\"SecuritiesCompanyCode\":\"00764B\",\"CompanyName\":\"群益25年美債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151216\",\"SecuritiesCompanyCode\":\"00772B\",\"CompanyName\":\"中信高評級公司債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151216\",\"SecuritiesCompanyCode\":\"00773B\",\"CompanyName\":\"中信優先金融債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151216\",\"SecuritiesCompanyCode\":\"00777B\",\"CompanyName\":\"凱基AAA至A公司債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151216\",\"SecuritiesCompanyCode\":\"00778B\",\"CompanyName\":\"凱基金融債20+\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151216\",\"SecuritiesCompanyCode\":\"00779B\",\"CompanyName\":\"凱基美債25+\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151216\",\"SecuritiesCompanyCode\":\"00781B\",\"CompanyName\":\"國泰A級科技債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151216\",\"SecuritiesCompanyCode\":\"00792B\",\"CompanyName\":\"群益A級公司債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151216\",\"SecuritiesCompanyCode\":\"00840B\",\"CompanyName\":\"凱基IG精選15+\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151216\",\"SecuritiesCompanyCode\":\"00853B\",\"CompanyName\":\"統一美債10年Aa-A\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151216\",\"SecuritiesCompanyCode\":\"00859B\",\"CompanyName\":\"群益0-1年美債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151216\",\"SecuritiesCompanyCode\":\"00862B\",\"CompanyName\":\"中信投資級公司債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151216\",\"SecuritiesCompanyCode\":\"00863B\",\"CompanyName\":\"中信全球電信債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151216\",\"SecuritiesCompanyCode\":\"00890B\",\"CompanyName\":\"凱基ESG BBB債15+\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151216\",\"SecuritiesCompanyCode\":\"00933B\",\"CompanyName\":\"國泰10Y+金融債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151216\",\"SecuritiesCompanyCode\":\"00937B\",\"CompanyName\":\"群益ESG投等債20+\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151216\",\"SecuritiesCompanyCode\":\"00948B\",\"CompanyName\":\"中信優息投資級債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151216\",\"SecuritiesCompanyCode\":\"00955\",\"CompanyName\":\"中信日本商社\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151216\",\"SecuritiesCompanyCode\":\"00957B\",\"CompanyName\":\"兆豐US優選投等債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151216\",\"SecuritiesCompanyCode\":\"00980D\",\"CompanyName\":\"主動聯博投等入息\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151216\",\"SecuritiesCompanyCode\":\"00980T\",\"CompanyName\":\"平衡凱基美國TOP\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151216\",\"SecuritiesCompanyCode\":\"00981D\",\"CompanyName\":\"主動中信非投等債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151216\",\"SecuritiesCompanyCode\":\"00982B\",\"CompanyName\":\"FT投資級債20+\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151216\",\"SecuritiesCompanyCode\":\"00985D\",\"CompanyName\":\"主動貝萊德優投等\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151216\",\"SecuritiesCompanyCode\":\"00988B\",\"CompanyName\":\"玉山嚴選非投債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151216\",\"SecuritiesCompanyCode\":\"00992B\",\"CompanyName\":\"街口優息非投債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151217\",\"SecuritiesCompanyCode\":\"6548\",\"CompanyName\":\"長科*\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"0.45000000\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151218\",\"SecuritiesCompanyCode\":\"00981B\",\"CompanyName\":\"第一金優選非投債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151218\",\"SecuritiesCompanyCode\":\"5278\",\"CompanyName\":\"尚凡*\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"0.30810707\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151221\",\"SecuritiesCompanyCode\":\"00697B\",\"CompanyName\":\"元大美債7-10\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151221\",\"SecuritiesCompanyCode\":\"00751B\",\"CompanyName\":\"元大AAA至A公司債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151221\",\"SecuritiesCompanyCode\":\"00787B\",\"CompanyName\":\"元大10年IG醫療債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151221\",\"SecuritiesCompanyCode\":\"00967B\",\"CompanyName\":\"元大優息美債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151221\",\"SecuritiesCompanyCode\":\"00968B\",\"CompanyName\":\"元大優息投等債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151223\",\"SecuritiesCompanyCode\":\"00836B\",\"CompanyName\":\"永豐10年A公司債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151223\",\"SecuritiesCompanyCode\":\"00856B\",\"CompanyName\":\"永豐1-3年美公債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151223\",\"SecuritiesCompanyCode\":\"00857B\",\"CompanyName\":\"永豐20年美公債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151223\",\"SecuritiesCompanyCode\":\"00958B\",\"CompanyName\":\"永豐ESG銀行債15+\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151223\",\"SecuritiesCompanyCode\":\"00990B\",\"CompanyName\":\"國泰收益非投等債\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"尚未公告\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1151229\",\"SecuritiesCompanyCode\":\"6488\",\"CompanyName\":\"環球晶\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"6.00000000\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"},\n{\"ExRrightsExDividendDate\":\"1160105\",\"SecuritiesCompanyCode\":\"5483\",\"CompanyName\":\"中美晶\",\"ExRrightsExDividend\":\"除息\",\"StockDividendRatio\":\"0.00000000\",\"SubscriptionRatioToNewSharesIssued\":\"0.00000000\",\"SubscriptionPricePerShare\":\"0.00\",\"CashDividend\":\"2.80000000\",\"AllocatedForPublicUnderwriting\":\"0\",\"SubscribedByEmployees\":\"0\",\"SubscribedByExistingShareholders\":\"0\",\"SubscribedProRataInThousandShares\":\"0.00000000\"}]\n",
+  "normalized": [
+    {
+      "market": "TPEx",
+      "stock_id": "00958B",
+      "stock_name": "永豐ESG銀行債15+",
+      "ex_date": "2026-11-24",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": 0.042,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "已提供金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00990B",
+      "stock_name": "國泰收益非投等債",
+      "ex_date": "2026-11-24",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": 0.077,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "已提供金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "6523",
+      "stock_name": "達爾膚",
+      "ex_date": "2026-11-26",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": 4.0,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "已提供金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00986B",
+      "stock_name": "FT金融債10+",
+      "ex_date": "2026-12-01",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": 0.02,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "已提供金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "4735",
+      "stock_name": "豪展",
+      "ex_date": "2026-12-01",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": 0.5,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "已提供金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00950B",
+      "stock_name": "凱基A級公司債",
+      "ex_date": "2026-12-02",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": 0.063,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "已提供金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00966B",
+      "stock_name": "統一ESG投等債15+",
+      "ex_date": "2026-12-02",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": 0.068,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "已提供金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00959B",
+      "stock_name": "大華投等美債15Y+",
+      "ex_date": "2026-12-03",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": 0.048,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "已提供金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00983B",
+      "stock_name": "大華優利美公債20",
+      "ex_date": "2026-12-03",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": 0.063,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "已提供金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00984B",
+      "stock_name": "大華優利美A債15",
+      "ex_date": "2026-12-03",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": 0.081,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "已提供金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "6160",
+      "stock_name": "欣技",
+      "ex_date": "2026-12-03",
+      "event_type": "權",
+      "cash_dividend_twd_per_share": 0.0,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "已提供金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "4749",
+      "stock_name": "新應材",
+      "ex_date": "2026-12-04",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": 4.5,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "已提供金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "6596",
+      "stock_name": "寬宏藝術",
+      "ex_date": "2026-12-10",
+      "event_type": "權",
+      "cash_dividend_twd_per_share": 0.0,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "已提供金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "7715",
+      "stock_name": "裕山",
+      "ex_date": "2026-12-10",
+      "event_type": "權",
+      "cash_dividend_twd_per_share": 0.0,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "已提供金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "8942",
+      "stock_name": "森鉅",
+      "ex_date": "2026-12-10",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": 1.0,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "已提供金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "6725",
+      "stock_name": "矽科宏晟",
+      "ex_date": "2026-12-11",
+      "event_type": "權",
+      "cash_dividend_twd_per_share": 0.0,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "已提供金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00942B",
+      "stock_name": "台新美A公司債20+",
+      "ex_date": "2026-12-15",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00970B",
+      "stock_name": "台新BBB投等債20+",
+      "ex_date": "2026-12-15",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00980B",
+      "stock_name": "台新特選IG債10+",
+      "ex_date": "2026-12-15",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00989B",
+      "stock_name": "台新美國非投等債",
+      "ex_date": "2026-12-15",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "8299",
+      "stock_name": "群聯",
+      "ex_date": "2026-12-15",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": 60.47193016,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "已提供金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00687B",
+      "stock_name": "國泰20年美債",
+      "ex_date": "2026-12-16",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00740B",
+      "stock_name": "富邦全球投等債",
+      "ex_date": "2026-12-16",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00741B",
+      "stock_name": "富邦全球非投等債",
+      "ex_date": "2026-12-16",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00764B",
+      "stock_name": "群益25年美債",
+      "ex_date": "2026-12-16",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00772B",
+      "stock_name": "中信高評級公司債",
+      "ex_date": "2026-12-16",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00773B",
+      "stock_name": "中信優先金融債",
+      "ex_date": "2026-12-16",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00777B",
+      "stock_name": "凱基AAA至A公司債",
+      "ex_date": "2026-12-16",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00778B",
+      "stock_name": "凱基金融債20+",
+      "ex_date": "2026-12-16",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00779B",
+      "stock_name": "凱基美債25+",
+      "ex_date": "2026-12-16",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00781B",
+      "stock_name": "國泰A級科技債",
+      "ex_date": "2026-12-16",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00792B",
+      "stock_name": "群益A級公司債",
+      "ex_date": "2026-12-16",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00840B",
+      "stock_name": "凱基IG精選15+",
+      "ex_date": "2026-12-16",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00853B",
+      "stock_name": "統一美債10年Aa-A",
+      "ex_date": "2026-12-16",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00859B",
+      "stock_name": "群益0-1年美債",
+      "ex_date": "2026-12-16",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00862B",
+      "stock_name": "中信投資級公司債",
+      "ex_date": "2026-12-16",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00863B",
+      "stock_name": "中信全球電信債",
+      "ex_date": "2026-12-16",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00890B",
+      "stock_name": "凱基ESG BBB債15+",
+      "ex_date": "2026-12-16",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00933B",
+      "stock_name": "國泰10Y+金融債",
+      "ex_date": "2026-12-16",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00937B",
+      "stock_name": "群益ESG投等債20+",
+      "ex_date": "2026-12-16",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00948B",
+      "stock_name": "中信優息投資級債",
+      "ex_date": "2026-12-16",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00955",
+      "stock_name": "中信日本商社",
+      "ex_date": "2026-12-16",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00957B",
+      "stock_name": "兆豐US優選投等債",
+      "ex_date": "2026-12-16",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00980D",
+      "stock_name": "主動聯博投等入息",
+      "ex_date": "2026-12-16",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00980T",
+      "stock_name": "平衡凱基美國TOP",
+      "ex_date": "2026-12-16",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00981D",
+      "stock_name": "主動中信非投等債",
+      "ex_date": "2026-12-16",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00982B",
+      "stock_name": "FT投資級債20+",
+      "ex_date": "2026-12-16",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00985D",
+      "stock_name": "主動貝萊德優投等",
+      "ex_date": "2026-12-16",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00988B",
+      "stock_name": "玉山嚴選非投債",
+      "ex_date": "2026-12-16",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00992B",
+      "stock_name": "街口優息非投債",
+      "ex_date": "2026-12-16",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "6548",
+      "stock_name": "長科*",
+      "ex_date": "2026-12-17",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": 0.45,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "已提供金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00981B",
+      "stock_name": "第一金優選非投債",
+      "ex_date": "2026-12-18",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "5278",
+      "stock_name": "尚凡*",
+      "ex_date": "2026-12-18",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": 0.30810707,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "已提供金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00697B",
+      "stock_name": "元大美債7-10",
+      "ex_date": "2026-12-21",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00751B",
+      "stock_name": "元大AAA至A公司債",
+      "ex_date": "2026-12-21",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00787B",
+      "stock_name": "元大10年IG醫療債",
+      "ex_date": "2026-12-21",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00967B",
+      "stock_name": "元大優息美債",
+      "ex_date": "2026-12-21",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00968B",
+      "stock_name": "元大優息投等債",
+      "ex_date": "2026-12-21",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00836B",
+      "stock_name": "永豐10年A公司債",
+      "ex_date": "2026-12-23",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00856B",
+      "stock_name": "永豐1-3年美公債",
+      "ex_date": "2026-12-23",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00857B",
+      "stock_name": "永豐20年美公債",
+      "ex_date": "2026-12-23",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00958B",
+      "stock_name": "永豐ESG銀行債15+",
+      "ex_date": "2026-12-23",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "00990B",
+      "stock_name": "國泰收益非投等債",
+      "ex_date": "2026-12-23",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": null,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "未公告金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "6488",
+      "stock_name": "環球晶",
+      "ex_date": "2026-12-29",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": 6.0,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "已提供金額"
+    },
+    {
+      "market": "TPEx",
+      "stock_id": "5483",
+      "stock_name": "中美晶",
+      "ex_date": "2027-01-05",
+      "event_type": "息",
+      "cash_dividend_twd_per_share": 2.8,
+      "stock_dividend_ratio_reported": 0.0,
+      "cash_status": "已提供金額"
+    }
+  ],
+  "coverage_statement": "僅當次滾動預告表，不代表歷史完整除權息資料"
+}

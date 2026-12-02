@@ -1,22 +1,22 @@
 {
   "version": "2.3.3",
-  "generated_at_taipei": "2026-12-01T07:25:00+08:00",
+  "generated_at_taipei": "2026-12-02T15:59:49+08:00",
   "status": "ok",
-  "rank_candidates": 49,
-  "eligible_ranked": 44,
-  "eligible_verified": 44,
+  "rank_candidates": 42,
+  "eligible_ranked": 40,
+  "eligible_verified": 40,
   "technical_status_counts": {
-    "三項確認": 10,
-    "部分確認": 31,
-    "尚未確認": 3
+    "三項確認": 15,
+    "部分確認": 23,
+    "尚未確認": 2
   },
   "holder_structure_counts": {
-    "持股結構分歧": 27,
-    "雙級距增加": 15,
+    "雙級距增加": 12,
+    "持股結構分歧": 26,
     "單級距增加，另一級距持平": 2
   },
   "eligible_data_status_counts": {
-    "可驗證": 44
+    "可驗證": 40
   },
   "anomaly_count": 0,
   "checks": [

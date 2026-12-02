@@ -1,45 +1,45 @@
 {
   "version": "2.9E",
-  "generated_at_taipei": "2026-12-01T07:27:37+08:00",
-  "valuation_stocks": 1984,
-  "valuation_peer_comparable": 1539,
-  "governance_stocks": 1991,
-  "chair_ceo_concurrent_count": 442,
+  "generated_at_taipei": "2026-12-02T16:02:54+08:00",
+  "valuation_stocks": 1985,
+  "valuation_peer_comparable": 1540,
+  "governance_stocks": 1992,
+  "chair_ceo_concurrent_count": 443,
   "sources": {
     "上市_valuation": {
       "status": "ok",
       "rows": 1088,
-      "source_sha256": "274cebc369e87d40015225e0511181b6137549445d9698b3e663d7c9ff93a0d3",
+      "source_sha256": "4d7eace1346c326c6a10375445d609785897689e7df0fa3daad157e1c4f70cbf",
       "source_url": "https://openapi.twse.com.tw/v1/exchangeReport/BWIBBU_ALL",
       "source_dates": [
-        "2026-11-30"
+        "2026-12-01"
       ]
     },
     "上櫃_valuation": {
       "status": "ok",
-      "rows": 896,
-      "source_sha256": "ca983331fe3aced20cb0e700e091ca2f0b1c3b864c4a3f80886a31dffc9f5aa4",
+      "rows": 897,
+      "source_sha256": "784b4c82724f616d9d54947152095b762cf0083b98c73c69be1bfeeee8ff1a09",
       "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_peratio_analysis",
       "source_dates": [
-        "2026-11-30"
+        "2026-12-01"
       ]
     },
     "上市_governance": {
       "status": "ok",
       "rows": 1092,
-      "source_sha256": "b76e20657d6ec7cfd7f180129dee0fac19f37367ed61988c8dca7995ca8403c2",
+      "source_sha256": "5fe5785eb648671a71856aa3dfb8de7b5f52f083f6ebbfef311193248f9e1ff7",
       "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap33_L",
       "source_dates": [
-        "2026-11-30"
+        "2026-12-01"
       ]
     },
     "上櫃_governance": {
       "status": "ok",
-      "rows": 899,
-      "source_sha256": "d2885eecfaadc8b1da53eb899c97270f36e372f1eb7dca8c67f015608fe76da4",
+      "rows": 900,
+      "source_sha256": "14cb266d0102b74e0c217252e1f2a465ff41e91404aa6d2529384c5554e782ac",
       "source_url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap33_O",
       "source_dates": [
-        "2026-11-30"
+        "2026-12-01"
       ]
     }
   },

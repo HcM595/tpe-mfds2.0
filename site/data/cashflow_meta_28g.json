@@ -1,6 +1,6 @@
 {
   "version": "2.8H.1",
-  "generated_at_taipei": "2026-12-01T07:26:10+08:00",
+  "generated_at_taipei": "2026-12-02T16:01:15+08:00",
   "focus_stocks": [
     "8064",
     "3533",
@@ -9,14 +9,14 @@
     "2308",
     "2206",
     "2208",
-    "2211",
     "2221",
     "2227",
     "2228",
     "2230",
-    "2231",
     "2233",
-    "2235"
+    "2235",
+    "2236",
+    "2237"
   ],
   "priority_stocks": [
     "8064",
@@ -26,15 +26,16 @@
     "2308"
   ],
   "batch_new_stock_cap": 10,
-  "general_business_income_universe": 1945,
+  "general_business_income_universe": 1946,
   "observations": 623,
   "unit_verified_observations": 623,
-  "fresh_unit_verified": 2,
-  "fresh_observations": 2,
+  "fresh_unit_verified": 5,
+  "fresh_observations": 5,
   "per_stock": {
     "8064": {
-      "status": "stale_backup",
-      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
+      "status": "ok",
+      "report_period": "2026Q3",
+      "sha256": "c200af03f23663094bf55ab1eb720917774eb885d4b156070daf963f3df5718b"
     },
     "3533": {
       "status": "stale_backup",
@@ -45,8 +46,9 @@
       "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
     "2330": {
-      "status": "stale_backup",
-      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
+      "status": "ok",
+      "report_period": "2026Q3",
+      "sha256": "fe99a1a72010b286e00a570c6a2f58787bb18d2cf058b50aab8834714be4c23a"
     },
     "2308": {
       "status": "stale_backup",
@@ -57,21 +59,18 @@
       "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
     "2208": {
-      "status": "stale_backup",
-      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
-    },
-    "2211": {
       "status": "ok",
       "report_period": "2026Q3",
-      "sha256": "95b722c6aacf5c12949cdb1d665a344e599c3030927b19fb9f640a62467ae2a7"
+      "sha256": "3510e18e3dd51a34a217c527f62cba52d9542244fe3df2b6aaa82361f9a58a08"
     },
     "2221": {
       "status": "stale_backup",
       "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
     "2227": {
-      "status": "stale_backup",
-      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
+      "status": "ok",
+      "report_period": "2026Q3",
+      "sha256": "d6b2c7847139f83165d5175338575f49f2c45612424863dd3ea142254ea4e277"
     },
     "2228": {
       "status": "stale_backup",
@@ -81,16 +80,20 @@
       "status": "stale_backup",
       "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
-    "2231": {
+    "2233": {
       "status": "ok",
       "report_period": "2026Q3",
-      "sha256": "7142b31e0903302f436baa6d462fd64c316b84efe97d2638025d6e946b03fb67"
+      "sha256": "8aabb071f68777904d05801c6cb644dda8d678f9e428e9b871af062b6c0d39ca"
     },
-    "2233": {
+    "2235": {
       "status": "stale_backup",
       "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
-    "2235": {
+    "2236": {
+      "status": "stale_backup",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
+    },
+    "2237": {
       "status": "stale_backup",
       "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
@@ -1214,13 +1217,13 @@
       "status": "not_checked_this_run",
       "report_period": "2026Q3"
     },
-    "2236": {
+    "2211": {
       "status": "not_checked_this_run",
-      "report_period": "2026Q2"
+      "report_period": "2026Q3"
     },
-    "2237": {
+    "2231": {
       "status": "not_checked_this_run",
-      "report_period": "2026Q2"
+      "report_period": "2026Q3"
     },
     "2239": {
       "status": "not_checked_this_run",

@@ -1,6 +1,6 @@
 {
   "version": "2.3A+B",
-  "generated_at_taipei": "2026-12-01T07:24:59.699571+08:00",
+  "generated_at_taipei": "2026-12-02T15:59:48.323255+08:00",
   "status": "ok",
   "master": {
     "source_status": {
@@ -8,14 +8,14 @@
       "上櫃": "ok"
     },
     "errors": [],
-    "count": 1991,
+    "count": 1992,
     "conflicting_ids": []
   },
-  "original_chip_matches": 49,
-  "candidate_rows": 49,
-  "eligible_ranked": 44,
+  "original_chip_matches": 42,
+  "candidate_rows": 42,
+  "eligible_ranked": 40,
   "excluded_or_pending": {
-    "20日平均成交額不足3000萬元": 5
+    "20日平均成交額不足3000萬元": 2
   },
   "min_20d_avg_turnover_twd": 30000000,
   "min_trade_days": 20,

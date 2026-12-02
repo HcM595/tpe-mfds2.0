@@ -1,6 +1,6 @@
 {
   "version": "2.8I",
-  "generated_at_taipei": "2026-12-01T07:26:32+08:00",
+  "generated_at_taipei": "2026-12-02T16:02:10+08:00",
   "observations": 568,
   "checked": 15,
   "fresh_success": 2,
@@ -9,17 +9,18 @@
   "amount_unit": "只有逐股MOPS原始表有唯一明確新台幣仟元標頭時才核實",
   "per_stock": {
     "8064": {
+      "status": "stale_backup",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
+    },
+    "3533": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "3533": {
-      "status": "stale_backup",
-      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
-    },
     "2345": {
-      "status": "stale_backup",
-      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
+      "status": "ok",
+      "income_unit_verified": true,
+      "period_aligned": true
     },
     "2330": {
       "status": "stale_backup",
@@ -33,18 +34,13 @@
       "status": "stale_backup",
       "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
-    "2103": {
-      "status": "ok",
-      "income_unit_verified": true,
-      "period_aligned": true
-    },
     "2201": {
       "status": "stale_backup",
       "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
     "2204": {
       "status": "stale_backup",
-      "reason": "<urlopen error timed out>"
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
     "2206": {
       "status": "stale_backup",
@@ -67,6 +63,10 @@
       "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
     "2228": {
+      "status": "stale_backup",
+      "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
+    },
+    "2230": {
       "status": "stale_backup",
       "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
@@ -761,6 +761,9 @@
       "status": "not_checked_this_run"
     },
     "2101": {
+      "status": "not_checked_this_run"
+    },
+    "2103": {
       "status": "not_checked_this_run"
     },
     "2104": {
@@ -1568,9 +1571,6 @@
       "status": "not_checked_this_run"
     },
     "2073": {
-      "status": "not_checked_this_run"
-    },
-    "2230": {
       "status": "not_checked_this_run"
     },
     "2235": {
