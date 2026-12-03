@@ -1,12 +1,12 @@
 {
   "version": "3.0V",
-  "generated_at_utc": "2026-12-02T08:00:16.838640Z",
+  "generated_at_utc": "2026-12-03T12:37:12.200417Z",
   "status": "verified_source_readiness_performance_blocked",
   "pdf_extractor": "pdftotext",
   "pdf_extractor_present": true,
   "source_manifest_sha256": {
-    "tpex_30s": "b25511bb3ecdfe27036476c937e028b448411825d320aca1c06b9d574a6c54c4",
-    "twse_30u": "18b49578d77a45ea40d48acb8f93aee596f1c922113ad187ff21d3e8d995e2f6"
+    "tpex_30s": "da2b4e74c2e1c2ae68adb4456f8102ea1fec753b5e1bca007b6a47873a6209d6",
+    "twse_30u": "b8297e9c6fcf165de6a6eb576f4267daf38f03eb1166696b59a06c1cd401215b"
   },
   "markets": {
     "TWSE_listed_cash_closure_2026_10_23": {

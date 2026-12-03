@@ -1,16 +1,16 @@
 {
   "version": "2.9R",
-  "reviewed_factor_rows": 5901,
-  "unique_stocks": 1967,
-  "archived_events": 6491,
+  "reviewed_factor_rows": 5877,
+  "unique_stocks": 1959,
+  "archived_events": 6624,
   "subject_categories": {
-    "other_corporate_disclosure": 1719,
+    "other_corporate_disclosure": 1801,
     "general_financial_statement_topic": 1634,
-    "unclassified_material_event": 3085,
-    "explicit_monthly_revenue_topic": 53
+    "unclassified_material_event": 3132,
+    "explicit_monthly_revenue_topic": 57
   },
-  "subject_only_candidate_links": 53,
-  "candidate_rows_after_price_cutoff": 1,
+  "subject_only_candidate_links": 57,
+  "candidate_rows_after_price_cutoff": 0,
   "verified_event_to_factor_value_links": 0,
   "official_first_publication_verified": 0,
   "historical_factor_eligible": 0,

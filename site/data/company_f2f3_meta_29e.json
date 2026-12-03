@@ -1,6 +1,6 @@
 {
   "version": "2.9E",
-  "generated_at_taipei": "2026-12-02T16:02:54+08:00",
+  "generated_at_taipei": "2026-12-03T20:38:53+08:00",
   "valuation_stocks": 1985,
   "valuation_peer_comparable": 1540,
   "governance_stocks": 1992,
@@ -9,37 +9,37 @@
     "上市_valuation": {
       "status": "ok",
       "rows": 1088,
-      "source_sha256": "4d7eace1346c326c6a10375445d609785897689e7df0fa3daad157e1c4f70cbf",
+      "source_sha256": "99650d992703c2f654d887afdc1a72a0dfcc45145ac744e34ed83fd2cbbc7954",
       "source_url": "https://openapi.twse.com.tw/v1/exchangeReport/BWIBBU_ALL",
       "source_dates": [
-        "2026-12-01"
+        "2026-12-02"
       ]
     },
     "上櫃_valuation": {
       "status": "ok",
       "rows": 897,
-      "source_sha256": "784b4c82724f616d9d54947152095b762cf0083b98c73c69be1bfeeee8ff1a09",
+      "source_sha256": "0256eb411a063bfbc6f16a507f2981c471d87f129c38318ac470570101a6cf45",
       "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_peratio_analysis",
       "source_dates": [
-        "2026-12-01"
+        "2026-12-03"
       ]
     },
     "上市_governance": {
       "status": "ok",
       "rows": 1092,
-      "source_sha256": "5fe5785eb648671a71856aa3dfb8de7b5f52f083f6ebbfef311193248f9e1ff7",
+      "source_sha256": "b555048b9abd49dbd834f5942e0df2c899a4745046854149080a5f1b23cf2ff8",
       "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap33_L",
       "source_dates": [
-        "2026-12-01"
+        "2026-12-02"
       ]
     },
     "上櫃_governance": {
       "status": "ok",
       "rows": 900,
-      "source_sha256": "14cb266d0102b74e0c217252e1f2a465ff41e91404aa6d2529384c5554e782ac",
+      "source_sha256": "75d82884174400c109e3f47fd7206a6bf561effc29cba95d641fc9587d162413",
       "source_url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap33_O",
       "source_dates": [
-        "2026-12-01"
+        "2026-12-02"
       ]
     }
   },

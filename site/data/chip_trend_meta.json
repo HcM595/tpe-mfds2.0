@@ -1,17 +1,17 @@
 {
   "version": "2.6B",
-  "generated_at_taipei": "2026-12-02T16:00:36+08:00",
+  "generated_at_taipei": "2026-12-03T20:37:17+08:00",
   "flow_source_status": "ok",
   "holder_source_status": "ok",
-  "flow_rows": 115281,
+  "flow_rows": 118965,
   "holder_rows": 53335,
-  "flow_stocks": 1982,
+  "flow_stocks": 1983,
   "holder_stocks": 2991,
-  "flow_date_latest": "2026-12-01",
+  "flow_date_latest": "2026-12-03",
   "holder_date_latest": "2026-11-27",
   "flow_max_records_per_stock": 120,
   "holder_max_records_per_stock": 26,
-  "dealer_missing_rows": 88770,
+  "dealer_missing_rows": 91682,
   "historical_data_complete": false,
   "notes": "資料僅為已封存之實際來源日期；未補日期、未推估、非官方獨立驗證，不能據此認定模型勝率。"
 }
