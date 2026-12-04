@@ -1,6 +1,6 @@
 {
   "version": "2.8I",
-  "generated_at_taipei": "2026-12-03T20:38:09+08:00",
+  "generated_at_taipei": "2026-12-05T03:04:40+08:00",
   "observations": 568,
   "checked": 15,
   "fresh_success": 15,
@@ -33,52 +33,52 @@
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2102": {
+    "2231": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2201": {
+    "2233": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2204": {
+    "2235": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2206": {
+    "2236": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2208": {
+    "2237": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2211": {
+    "2239": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2221": {
+    "2241": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2227": {
+    "2243": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2228": {
+    "2247": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2230": {
+    "2248": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
@@ -776,6 +776,9 @@
     "2101": {
       "status": "not_checked_this_run"
     },
+    "2102": {
+      "status": "not_checked_this_run"
+    },
     "2103": {
       "status": "not_checked_this_run"
     },
@@ -803,31 +806,25 @@
     "2115": {
       "status": "not_checked_this_run"
     },
-    "2231": {
+    "2201": {
       "status": "not_checked_this_run"
     },
-    "2233": {
+    "2204": {
       "status": "not_checked_this_run"
     },
-    "2236": {
+    "2206": {
       "status": "not_checked_this_run"
     },
-    "2237": {
+    "2208": {
       "status": "not_checked_this_run"
     },
-    "2239": {
+    "2211": {
       "status": "not_checked_this_run"
     },
-    "2241": {
+    "2227": {
       "status": "not_checked_this_run"
     },
-    "2243": {
-      "status": "not_checked_this_run"
-    },
-    "2247": {
-      "status": "not_checked_this_run"
-    },
-    "2248": {
+    "2228": {
       "status": "not_checked_this_run"
     },
     "2250": {
@@ -1586,7 +1583,10 @@
     "2073": {
       "status": "not_checked_this_run"
     },
-    "2235": {
+    "2221": {
+      "status": "not_checked_this_run"
+    },
+    "2230": {
       "status": "not_checked_this_run"
     },
     "2249": {

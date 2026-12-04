@@ -1,13 +1,13 @@
 {
   "version": "3.0R",
-  "generated_at_utc": "2026-12-03T12:37:12.882136Z",
+  "generated_at_utc": "2026-12-04T19:03:50.285734Z",
   "status": "original_sources_verified_no_performance",
-  "source_csv_sha256": "598b5fc26933f8b5a09e5997788ec7b13bf08f560243f2d6f49048c5184f9b5c",
-  "source_historical_meta_sha256": "c5dc404d5416606c3b464d4ec4b0f1dcacb671e50778bf731f99bcdbc9c0590f",
-  "source_archive_index_sha256": "adf04291465d7ebad7d2b5a8393242e20e53d4d5924a56507a0845f5e5c0c617",
-  "source_calendar_sha256": "194b99f962dc9b94cc1800ada0ae0f0894bbe50c757a158bf2a6ec45e01c2f06",
+  "source_csv_sha256": "35a43c2a3e56f671cbd2a937cb79993cae5a9f8fb2857d7ac7cdced6cde7da09",
+  "source_historical_meta_sha256": "c4d9c612d900cbcb7b56f121064869c6c99d8a8e7b9e5216097ecbe2162b3046",
+  "source_archive_index_sha256": "0f0ac7b9587572d6309634395d10790fd6585dee4a0fe632e77b4aa3df5df508",
+  "source_calendar_sha256": "f32eede63bc77c2d0f6cc96f80480980ec1f1c1c16d295c1be3300a4fccd083b",
   "source_market_exceptions_sha256": "75be8f2fd53e419f5e616266536fe36f9d2f71e4156b256ada6ef4b2f2f8cb89",
-  "source_official_closure_30u_sha256": "b8297e9c6fcf165de6a6eb576f4267daf38f03eb1166696b59a06c1cd401215b",
+  "source_official_closure_30u_sha256": "a2abf65409ee578f036175cc8c3dc7b4773e4d6e737fdff3afedd3e9d6efe977",
   "independently_documented_cash_market_closures": [
     {
       "market": "上市",
@@ -15,17 +15,17 @@
     }
   ],
   "first_archived_price_date": "2026-10-21",
-  "last_archived_price_date": "2026-12-03",
-  "verified_price_days": 28,
-  "archived_stock_day_records": 1777,
-  "stocks_appearing_in_any_archive": 322,
+  "last_archived_price_date": "2026-12-04",
+  "verified_price_days": 29,
+  "archived_stock_day_records": 1823,
+  "stocks_appearing_in_any_archive": 325,
   "verified_raw_source_rows": {
-    "flow": 1777,
-    "holder": 1777,
-    "tech": 1580
+    "flow": 1823,
+    "holder": 1823,
+    "tech": 1618
   },
   "day_market_status_counts": {
-    "verified_first_capture": 56,
+    "verified_first_capture": 58,
     "verified_original_market_closure": 1,
     "extraordinary_closure_requires_official_source": 1,
     "unarchived_possible_session": 4

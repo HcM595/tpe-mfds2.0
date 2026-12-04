@@ -390,7 +390,17 @@
       "first_signal_observed_at_utc": "2026-12-03T12:36:49.705129Z",
       "qualified_entries": 33,
       "source_snapshot_id": "20261203T123649705129Z-run47106998458-attempt1"
+    },
+    {
+      "cohort_id": "cohort-141eb54f98173408636aa689",
+      "cohort_path": "forward_cohorts/cohort-141eb54f98173408636aa689.json",
+      "cohort_sha256": "7f240fcb88507310dfcd5bea4b420901c6b27086c2fb750c471bc212abcf8744",
+      "signal_fingerprint": "141eb54f98173408636aa689999ef33f0da6667e75b470270c349a9fdf8ff830",
+      "registered_at_utc": "2026-12-04T19:03:44.739313Z",
+      "first_signal_observed_at_utc": "2026-12-04T19:03:24.272907Z",
+      "qualified_entries": 37,
+      "source_snapshot_id": "20261204T190324272907Z-run47403937890-attempt1"
     }
   ],
-  "cohorts_total": 39
+  "cohorts_total": 40
 }
