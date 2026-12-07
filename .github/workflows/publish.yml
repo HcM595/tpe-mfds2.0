@@ -19,6 +19,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
   pages: write
   id-token: write
 
@@ -288,6 +289,26 @@ jobs:
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site
+      - name: 等待 GitHub Pages 成品可讀取
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for attempt in $(seq 1 18); do
+            if response=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts?name=github-pages&per_page=100"); then
+              count=$(jq '[.artifacts[] | select(.name == "github-pages" and .expired == false and .size_in_bytes > 0)] | length' <<< "$response")
+              if [ "$count" -eq 1 ]; then
+                echo "Pages artifact is visible and ready."
+                exit 0
+              fi
+              echo "Attempt $attempt: found $count usable Pages artifacts."
+            else
+              echo "Attempt $attempt: artifact API temporarily unavailable."
+            fi
+            if [ "$attempt" -lt 18 ]; then sleep 10; fi
+          done
+          echo "::error::GitHub Pages artifact not uniquely visible after bounded polling; deployment stopped."
+          exit 1
       - name: 發布網頁
         uses: actions/deploy-pages@v4
         id: deployment
