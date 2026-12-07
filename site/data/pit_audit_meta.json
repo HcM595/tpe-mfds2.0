@@ -2,39 +2,43 @@
   "version": "2.4B",
   "status": "ok",
   "note_status": "ok表示稽核成功產出，不代表通過嚴格回測",
-  "generated_at_taipei": "2026-12-05T03:03:26+08:00",
-  "audited_snapshot_id": "20261204T190324272907Z-run47403937890-attempt1",
-  "first_seen_snapshot_id": "20261204T190324272907Z-run47403937890-attempt1",
-  "signal_first_observed_at_utc": "2026-12-04T19:03:24.272907Z",
+  "generated_at_taipei": "2026-12-08T07:51:02+08:00",
+  "audited_snapshot_id": "20261207T235059901125Z-run47947922940-attempt1",
+  "first_seen_snapshot_id": "20261207T235059901125Z-run47947922940-attempt1",
+  "signal_first_observed_at_utc": "2026-12-07T23:50:59.901125Z",
   "audited_source_dates": [
-    "2026-12-04"
+    "2026-12-07"
   ],
-  "snapshot_index_total": 157,
-  "unique_signal_fingerprints": 40,
+  "snapshot_index_total": 158,
+  "unique_signal_fingerprints": 41,
   "repeated_signal_snapshots": 117,
   "snapshot_integrity": "indexed_sha256_and_archived_source_hashes_verified",
-  "candidate_rows": 46,
-  "eligible_ranked": 38,
+  "candidate_rows": 44,
+  "eligible_ranked": 41,
   "forward_observation_status_counts": {
-    "可前瞻觀察_仍需來源核實": 37,
-    "暫緩_資料須核對": 1,
-    "不列入_非有效排名": 8
+    "可前瞻觀察_仍需來源核實": 39,
+    "暫緩_資料須核對": 2,
+    "不列入_非有效排名": 3
   },
   "strict_historical_backtest_eligible": 0,
-  "manual_holder_anomaly_count": 1,
+  "manual_holder_anomaly_count": 2,
   "manual_holder_anomalies": [
     {
       "stock_id": "2355",
       "stock_name": "敬鵬"
+    },
+    {
+      "stock_id": "4916",
+      "stock_name": "事欣科"
     }
   ],
   "flow_arithmetic_status_counts": {
-    "五日算術核對一致": 38,
-    "未排名_不核對": 8
+    "五日算術核對一致": 41,
+    "未排名_不核對": 3
   },
   "holder_arithmetic_status_counts": {
-    "四週算術核對一致_公布時間未確認": 38,
-    "未排名_不核對": 8
+    "四週算術核對一致_公布時間未確認": 41,
+    "未排名_不核對": 3
   },
   "source_time_metadata": {
     "official_price_day": "日期已知，官方精確發布時間未逐日核對",

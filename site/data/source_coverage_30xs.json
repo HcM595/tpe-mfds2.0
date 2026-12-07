@@ -1,51 +1,51 @@
 {
   "version": "3.0X-S",
-  "built_at_utc": "2026-12-04T19:05:40.407019+00:00",
+  "built_at_utc": "2026-12-07T23:53:41.369931+00:00",
   "source_snapshot_schema": "3.0E",
   "sources": [
     {
       "key": "factor",
       "path": "data/factor_evidence_29a.csv",
-      "rows": 1949,
-      "unique_stocks": 1949,
-      "asof_min": "2026-12-04",
-      "asof_max": "2026-12-04",
+      "rows": 1946,
+      "unique_stocks": 1946,
+      "asof_min": "2026-12-07",
+      "asof_max": "2026-12-07",
       "missing_asof": 0
     },
     {
       "key": "chip",
       "path": "data/chip_signals.csv",
-      "rows": 2991,
-      "unique_stocks": 2991,
+      "rows": 2993,
+      "unique_stocks": 2993,
       "asof_min": "2026-09-08",
-      "asof_max": "2026-12-04",
-      "missing_asof": 1008
+      "asof_max": "2026-12-07",
+      "missing_asof": 1010
     },
     {
       "key": "tech",
       "path": "data/tech_crosscheck.csv",
-      "rows": 46,
-      "unique_stocks": 46,
-      "asof_min": "2026-12-04",
-      "asof_max": "2026-12-04",
+      "rows": 44,
+      "unique_stocks": 44,
+      "asof_min": "2026-12-07",
+      "asof_max": "2026-12-07",
       "missing_asof": 0
     },
     {
       "key": "industry",
       "path": "data/industry_relative_28c.csv",
-      "rows": 1949,
-      "unique_stocks": 1949,
-      "asof_min": "2026-12-04",
-      "asof_max": "2026-12-04",
+      "rows": 1946,
+      "unique_stocks": 1946,
+      "asof_min": "2026-12-07",
+      "asof_max": "2026-12-07",
       "missing_asof": 0
     },
     {
       "key": "risk",
       "path": "data/risk_observations_28d.csv",
-      "rows": 1949,
-      "unique_stocks": 1949,
-      "asof_min": "2026-12-04",
-      "asof_max": "2026-12-04",
+      "rows": 1946,
+      "unique_stocks": 1946,
+      "asof_min": "2026-12-07",
+      "asof_max": "2026-12-07",
       "missing_asof": 0
     },
     {
@@ -53,8 +53,8 @@
       "path": "data/f2_valuation_29e.csv",
       "rows": 1984,
       "unique_stocks": 1984,
-      "asof_min": "2026-12-03",
-      "asof_max": "2026-12-04",
+      "asof_min": "2026-12-07",
+      "asof_max": "2026-12-07",
       "missing_asof": 0
     },
     {
@@ -69,24 +69,24 @@
     {
       "key": "publication",
       "path": "data/publication_gate_29o.csv",
-      "rows": 1949,
-      "unique_stocks": 1949,
-      "asof_min": "2026-12-04",
-      "asof_max": "2026-12-04",
+      "rows": 1946,
+      "unique_stocks": 1946,
+      "asof_min": "2026-12-07",
+      "asof_max": "2026-12-07",
       "missing_asof": 0
     },
     {
       "key": "actions",
       "path": "data/corporate_action_readiness_30e.csv",
-      "rows": 1949,
-      "unique_stocks": 1949,
-      "asof_min": "2026-12-04",
-      "asof_max": "2026-12-04",
+      "rows": 1946,
+      "unique_stocks": 1946,
+      "asof_min": "2026-12-07",
+      "asof_max": "2026-12-07",
       "missing_asof": 0
     }
   ],
-  "historical_first_captured_sessions": 29,
-  "historical_stock_session_observations": 1823,
+  "historical_first_captured_sessions": 30,
+  "historical_stock_session_observations": 1867,
   "certified_trade_samples": 0,
   "win_rate": null,
   "prediction_enabled": false,
