@@ -1,9 +1,9 @@
 {
   "version": "3.0E",
   "stocks": 1946,
-  "source_price_asof": "2026-12-07",
-  "stocks_with_observed_official_historical_events": 1460,
-  "official_events_in_latest60_observed_sessions": 142,
+  "source_price_asof": "2026-12-08",
+  "stocks_with_observed_official_historical_events": 1462,
+  "official_events_in_latest60_observed_sessions": 129,
   "prior_raw_close_pairs_checked": 1441,
   "prior_raw_close_mismatches": 2,
   "stocks_with_prior_close_mismatch": 2,

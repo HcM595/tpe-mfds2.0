@@ -1,40 +1,40 @@
 {
   "version": "2.4C",
   "status": "ok",
-  "generated_at_taipei": "2026-12-08T07:58:12+08:00",
-  "latest_audited_snapshot_id": "20261207T235756119935Z-run47949044381-attempt1",
-  "latest_signal_first_observed_at_utc": "2026-12-07T23:50:59.901125Z",
-  "latest_cohort_id": "cohort-022e0bea9db640ce0136f681",
-  "new_cohort_created": false,
-  "cohorts_total": 41,
-  "latest_cohort_registered_at_utc": "2026-12-07T23:51:19.235740Z",
-  "latest_cohort_qualified": 39,
-  "observation_rows_all_cohorts": 2603,
-  "observation_eligible_rows_all_cohorts": 2246,
-  "data_quality_isolated_rows": 357,
+  "generated_at_taipei": "2026-12-09T05:58:03+08:00",
+  "latest_audited_snapshot_id": "20261208T215748765793Z-run48170705630-attempt1",
+  "latest_signal_first_observed_at_utc": "2026-12-08T21:57:48.765793Z",
+  "latest_cohort_id": "cohort-76b6d1f4c8a6e575f8d0ca6b",
+  "new_cohort_created": true,
+  "cohorts_total": 42,
+  "latest_cohort_registered_at_utc": "2026-12-08T21:58:03.339079Z",
+  "latest_cohort_qualified": 43,
+  "observation_rows_all_cohorts": 2650,
+  "observation_eligible_rows_all_cohorts": 2289,
+  "data_quality_isolated_rows": 361,
   "market_classification_conflicts": 0,
-  "unique_signal_fingerprints_in_archive": 41,
+  "unique_signal_fingerprints_in_archive": 42,
   "repeat_signal_snapshots": 118,
   "horizon_status_counts": {
     "10": {
-      "觀察期已走完_報酬尚未驗證": 1764,
-      "不列入_非有效排名": 330,
+      "觀察期已走完_報酬尚未驗證": 1806,
+      "不列入_非有效排名": 334,
       "暫緩_異常待核實": 27,
-      "觀察中_無績效": 443,
-      "等待參考交易日": 39
+      "觀察中_無績效": 401,
+      "等待參考交易日": 82
     },
     "20": {
-      "觀察期已走完_報酬尚未驗證": 1004,
-      "不列入_非有效排名": 330,
+      "觀察期已走完_報酬尚未驗證": 1071,
+      "不列入_非有效排名": 334,
       "暫緩_異常待核實": 27,
-      "觀察中_無績效": 1203,
-      "等待參考交易日": 39
+      "觀察中_無績效": 1136,
+      "等待參考交易日": 82
     },
     "60": {
       "觀察中_無績效": 2207,
-      "不列入_非有效排名": 330,
+      "不列入_非有效排名": 334,
       "暫緩_異常待核實": 27,
-      "等待參考交易日": 39
+      "等待參考交易日": 82
     }
   },
   "calendar_validation_version": "2.4D",
@@ -59,12 +59,12 @@
     },
     "coverage_dates": {
       "上市": {
-        "first": "2026-04-14",
-        "last": "2026-12-07"
+        "first": "2026-04-15",
+        "last": "2026-12-08"
       },
       "上櫃": {
-        "first": "2026-04-14",
-        "last": "2026-12-07"
+        "first": "2026-04-15",
+        "last": "2026-12-08"
       }
     }
   },

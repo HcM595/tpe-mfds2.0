@@ -1,28 +1,28 @@
 {
   "version": "3.0W",
   "status": "source_bytes_attested_not_trade_certified",
-  "issued_at_utc": "2026-12-08T00:00:16.838740Z",
+  "issued_at_utc": "2026-12-08T21:59:47.745759Z",
   "site_release": "3.0W",
   "source_files": [
     {
       "path": "data/archive_coverage_meta_30r.json",
-      "sha256": "1f6608a1847dffaf048619069e0cdaaf82542f654878ee3e597f804dd390d996",
+      "sha256": "93a2422e79b02e4fabdd0838776104b52338e4a7fef45eb585c49d7e078aacf0",
       "bytes": 2109
     },
     {
       "path": "data/archive_day_coverage_30r.csv",
-      "sha256": "d05db2ac32ffe21d718d9e2d4213dad8b92828350e71c25a1a9965ccd65d2f08",
-      "bytes": 10333
+      "sha256": "af1d1a9f932586240aa05628e2ab1960b65293e62bc131ce921a28978ea5b166",
+      "bytes": 10640
     },
     {
       "path": "data/historical_evidence_30q.csv",
-      "sha256": "3b52a3d007e5917b54ea24c177354e670ba96433d43b28ba8e7230964a8b50b3",
-      "bytes": 1274173
+      "sha256": "e1a391e60d6f2dc92c95d3a7883429a145ccf533366916feb04d776b2d693d32",
+      "bytes": 1306199
     },
     {
       "path": "data/historical_evidence_meta_30q.json",
-      "sha256": "f82d7961eb67428e9a21a66b2bffe1938db091c96b63b6715f72955b909b93e4",
-      "bytes": 12826
+      "sha256": "defafda2e235224b310641f7187400deb3e100c81864cf4b11618e3319d22b14",
+      "bytes": 13162
     },
     {
       "path": "data/market_session_exceptions.csv",
@@ -31,7 +31,7 @@
     },
     {
       "path": "data/official_closure_notice_evidence_30u.json",
-      "sha256": "1389caa0c2d9c88a044859fb1e73e95de356740e833b13d62ca6175ef15b53dc",
+      "sha256": "460117714c3cffd621e9518d011cad9f4df4dfe6e53debe394de63029c0a7272",
       "bytes": 2316
     },
     {
@@ -41,27 +41,27 @@
     },
     {
       "path": "data/official_session_calendar.json",
-      "sha256": "9d8601225e5ed675065e01e3ffa82039b1ad86b253bae2433651d12742e1e246",
+      "sha256": "9b7563d51debbe9b8472614bc1225e4e83368c443ae73179b29bd311a755b3df",
       "bytes": 2304
     },
     {
       "path": "data/official_source_readiness_30v.json",
-      "sha256": "e1ec68fb26a468aba03292093c85581156eac5e00eb76eaeb6c4a5d5484f38af",
+      "sha256": "2217680e91f5c0cd9bf3e15e0cde1a38d94c8543e35705ca7a6558505e91ad0c",
       "bytes": 1895
     },
     {
       "path": "data/signal_archive_index.json",
-      "sha256": "41b6bdd577326f186f32e217feb4d12f8d1e088af0b380b29faded6d4b249c49",
-      "bytes": 110008
+      "sha256": "3ce871d7f49ee0b679da69415885d0e46606669a7abcfdfe3f30c007c930e9cb",
+      "bytes": 110699
     },
     {
       "path": "data/stock_candidate_coverage_30r.csv",
-      "sha256": "68613be1792e2bf1131a6b876bfad4b272f4b2b267754b8edd2754040748d3e3",
-      "bytes": 51374
+      "sha256": "a77a098d1f5e9a7e46470a73c5e43d2ebddd70c5d8a9f181dd1120b3c41c5717",
+      "bytes": 52157
     },
     {
       "path": "data/tpex_calendar_evidence_30s.json",
-      "sha256": "87fb3a9361843059dcd00204101ebff926e211bc161cff0bd57ec2f53b227b26",
+      "sha256": "d3f28d709d628340ddbd273851cb6ad6b1d0d3b0ad1311c6afd57399704b7b04",
       "bytes": 1522
     },
     {

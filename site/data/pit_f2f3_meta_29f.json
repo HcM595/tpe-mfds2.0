@@ -1,9 +1,9 @@
 {
   "version": "2.9F",
-  "generated_at_taipei": "2026-12-08T08:00:04+08:00",
+  "generated_at_taipei": "2026-12-09T05:59:32+08:00",
   "whole_universe_stocks": 1946,
-  "source_version_rows": 112995,
-  "new_versions_this_run": 0,
+  "source_version_rows": 116971,
+  "new_versions_this_run": 3976,
   "factors": {
     "F2": {
       "first_observed_after_price_cutoff": 1941,

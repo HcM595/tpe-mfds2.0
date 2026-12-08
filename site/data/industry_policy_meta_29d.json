@@ -1,10 +1,10 @@
 {
   "version": "2.9D",
-  "generated_at_taipei": "2026-12-08T07:59:54+08:00",
+  "generated_at_taipei": "2026-12-09T05:59:23+08:00",
   "official_listings_checked": 2,
-  "source_verified_this_run": 0,
+  "source_verified_this_run": 1,
   "status_by_event": {
-    "IDA-2026-09-01-AIWAN": "stale_backup",
+    "IDA-2026-09-01-AIWAN": "ok",
     "IDA-2026-09-14-MINERALS": "stale_backup"
   },
   "official_agency": "經濟部產業發展署",

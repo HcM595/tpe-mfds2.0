@@ -1,6 +1,6 @@
 {
   "version": "2.8F",
-  "generated_at_taipei": "2026-12-08T07:58:37+08:00",
+  "generated_at_taipei": "2026-12-09T05:58:21+08:00",
   "rows": 1946,
   "markets": {
     "上市": {
@@ -14,7 +14,7 @@
       "rows": 893,
       "latest_period": "2026Q3",
       "source": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap06_O_ci",
-      "sha256": "3fdffb59f6ab6a8b2b92652e010411213c4bbd881683ed424a33ecc764041d1d",
+      "sha256": "fecfa8e3ca38263da5a99321c06021d7d45f132d5cfd1dc947719ee9afec75e5",
       "excluded": {}
     }
   },
