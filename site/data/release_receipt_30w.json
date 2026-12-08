@@ -1,12 +1,12 @@
 {
   "version": "3.0W",
   "status": "source_bytes_attested_not_trade_certified",
-  "issued_at_utc": "2026-12-07T23:53:41.893463Z",
+  "issued_at_utc": "2026-12-08T00:00:16.838740Z",
   "site_release": "3.0W",
   "source_files": [
     {
       "path": "data/archive_coverage_meta_30r.json",
-      "sha256": "eba5a8c7d754a2e25556f64816f678484ae8e6eedabb6bc60bbca408cad2c8db",
+      "sha256": "1f6608a1847dffaf048619069e0cdaaf82542f654878ee3e597f804dd390d996",
       "bytes": 2109
     },
     {
@@ -21,7 +21,7 @@
     },
     {
       "path": "data/historical_evidence_meta_30q.json",
-      "sha256": "04951c62194f7669a0c280bdd6053db792d932fe11de5bb7b42ee35ba980c9c4",
+      "sha256": "f82d7961eb67428e9a21a66b2bffe1938db091c96b63b6715f72955b909b93e4",
       "bytes": 12826
     },
     {
@@ -31,7 +31,7 @@
     },
     {
       "path": "data/official_closure_notice_evidence_30u.json",
-      "sha256": "bb024cc882620560949c5631074aa5f4d4e5701913ff099ad12a6785e25fa002",
+      "sha256": "1389caa0c2d9c88a044859fb1e73e95de356740e833b13d62ca6175ef15b53dc",
       "bytes": 2316
     },
     {
@@ -41,18 +41,18 @@
     },
     {
       "path": "data/official_session_calendar.json",
-      "sha256": "934e9d34f1ef445473ddf890cbe44efad0c14d22d083174d0ff71018f2c2bbc0",
+      "sha256": "9d8601225e5ed675065e01e3ffa82039b1ad86b253bae2433651d12742e1e246",
       "bytes": 2304
     },
     {
       "path": "data/official_source_readiness_30v.json",
-      "sha256": "e14de4ff90008771bf1b05d41d857762d55f2da3306757a844e09e14a265340d",
+      "sha256": "e1ec68fb26a468aba03292093c85581156eac5e00eb76eaeb6c4a5d5484f38af",
       "bytes": 1895
     },
     {
       "path": "data/signal_archive_index.json",
-      "sha256": "0a00af6ec50fa0348958891d2eb003c5ec8bb5797c60f2acb270edd99a49fadc",
-      "bytes": 109318
+      "sha256": "41b6bdd577326f186f32e217feb4d12f8d1e088af0b380b29faded6d4b249c49",
+      "bytes": 110008
     },
     {
       "path": "data/stock_candidate_coverage_30r.csv",
@@ -61,7 +61,7 @@
     },
     {
       "path": "data/tpex_calendar_evidence_30s.json",
-      "sha256": "48a65522d42dc618aa0a83da1007ad9fc428bd52827400789b36b1c4de89e8fa",
+      "sha256": "87fb3a9361843059dcd00204101ebff926e211bc161cff0bd57ec2f53b227b26",
       "bytes": 1522
     },
     {

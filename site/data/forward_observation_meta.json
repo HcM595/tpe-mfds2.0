@@ -1,11 +1,11 @@
 {
   "version": "2.4C",
   "status": "ok",
-  "generated_at_taipei": "2026-12-08T07:51:19+08:00",
-  "latest_audited_snapshot_id": "20261207T235059901125Z-run47947922940-attempt1",
+  "generated_at_taipei": "2026-12-08T07:58:12+08:00",
+  "latest_audited_snapshot_id": "20261207T235756119935Z-run47949044381-attempt1",
   "latest_signal_first_observed_at_utc": "2026-12-07T23:50:59.901125Z",
   "latest_cohort_id": "cohort-022e0bea9db640ce0136f681",
-  "new_cohort_created": true,
+  "new_cohort_created": false,
   "cohorts_total": 41,
   "latest_cohort_registered_at_utc": "2026-12-07T23:51:19.235740Z",
   "latest_cohort_qualified": 39,
@@ -14,7 +14,7 @@
   "data_quality_isolated_rows": 357,
   "market_classification_conflicts": 0,
   "unique_signal_fingerprints_in_archive": 41,
-  "repeat_signal_snapshots": 117,
+  "repeat_signal_snapshots": 118,
   "horizon_status_counts": {
     "10": {
       "觀察期已走完_報酬尚未驗證": 1764,
