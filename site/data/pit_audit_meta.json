@@ -2,32 +2,38 @@
   "version": "2.4B",
   "status": "ok",
   "note_status": "ok表示稽核成功產出，不代表通過嚴格回測",
-  "generated_at_taipei": "2026-12-09T05:57:50+08:00",
-  "audited_snapshot_id": "20261208T215748765793Z-run48170705630-attempt1",
-  "first_seen_snapshot_id": "20261208T215748765793Z-run48170705630-attempt1",
-  "signal_first_observed_at_utc": "2026-12-08T21:57:48.765793Z",
+  "generated_at_taipei": "2026-12-10T08:54:36+08:00",
+  "audited_snapshot_id": "20261210T005434327908Z-run48443641947-attempt1",
+  "first_seen_snapshot_id": "20261210T005434327908Z-run48443641947-attempt1",
+  "signal_first_observed_at_utc": "2026-12-10T00:54:34.327908Z",
   "audited_source_dates": [
-    "2026-12-08"
+    "2026-12-09"
   ],
-  "snapshot_index_total": 160,
-  "unique_signal_fingerprints": 42,
+  "snapshot_index_total": 161,
+  "unique_signal_fingerprints": 43,
   "repeated_signal_snapshots": 118,
   "snapshot_integrity": "indexed_sha256_and_archived_source_hashes_verified",
-  "candidate_rows": 47,
-  "eligible_ranked": 43,
+  "candidate_rows": 41,
+  "eligible_ranked": 37,
   "forward_observation_status_counts": {
-    "可前瞻觀察_仍需來源核實": 43,
-    "不列入_非有效排名": 4
+    "可前瞻觀察_仍需來源核實": 36,
+    "不列入_非有效排名": 4,
+    "暫緩_資料須核對": 1
   },
   "strict_historical_backtest_eligible": 0,
-  "manual_holder_anomaly_count": 0,
-  "manual_holder_anomalies": [],
+  "manual_holder_anomaly_count": 1,
+  "manual_holder_anomalies": [
+    {
+      "stock_id": "3715",
+      "stock_name": "定穎投控"
+    }
+  ],
   "flow_arithmetic_status_counts": {
-    "五日算術核對一致": 43,
+    "五日算術核對一致": 37,
     "未排名_不核對": 4
   },
   "holder_arithmetic_status_counts": {
-    "四週算術核對一致_公布時間未確認": 43,
+    "四週算術核對一致_公布時間未確認": 37,
     "未排名_不核對": 4
   },
   "source_time_metadata": {

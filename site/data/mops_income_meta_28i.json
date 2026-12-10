@@ -1,10 +1,10 @@
 {
   "version": "2.8I",
-  "generated_at_taipei": "2026-12-09T05:58:49+08:00",
+  "generated_at_taipei": "2026-12-10T08:56:02+08:00",
   "observations": 568,
   "checked": 15,
-  "fresh_success": 15,
-  "fresh_ytd_unit_period_aligned": 15,
+  "fresh_success": 10,
+  "fresh_ytd_unit_period_aligned": 10,
   "income_report_ytd": "從MOPS第6欄提取當年年初累計本期淨利；第2欄為單季，不混用",
   "amount_unit": "只有逐股MOPS原始表有唯一明確新台幣仟元標頭時才核實",
   "per_stock": {
@@ -33,55 +33,50 @@
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2342": {
+    "2357": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2347": {
+    "2359": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2348": {
+    "2360": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2349": {
+    "2362": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2351": {
+    "2363": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2352": {
-      "status": "ok",
-      "income_unit_verified": true,
-      "period_aligned": true
+    "2364": {
+      "status": "stale_backup",
+      "reason": "<urlopen error [Errno 111] Connection refused>"
     },
-    "2353": {
-      "status": "ok",
-      "income_unit_verified": true,
-      "period_aligned": true
+    "2365": {
+      "status": "stale_backup",
+      "reason": "<urlopen error [Errno 111] Connection refused>"
     },
-    "2354": {
-      "status": "ok",
-      "income_unit_verified": true,
-      "period_aligned": true
+    "2367": {
+      "status": "stale_backup",
+      "reason": "<urlopen error timed out>"
     },
-    "2355": {
-      "status": "ok",
-      "income_unit_verified": true,
-      "period_aligned": true
+    "2368": {
+      "status": "stale_backup",
+      "reason": "<urlopen error [Errno 111] Connection refused>"
     },
-    "2356": {
-      "status": "ok",
-      "income_unit_verified": true,
-      "period_aligned": true
+    "2369": {
+      "status": "stale_backup",
+      "reason": "<urlopen error timed out>"
     },
     "1101": {
       "status": "not_checked_this_run"
@@ -923,37 +918,37 @@
     "2340": {
       "status": "not_checked_this_run"
     },
+    "2342": {
+      "status": "not_checked_this_run"
+    },
     "2344": {
       "status": "not_checked_this_run"
     },
-    "2357": {
+    "2347": {
       "status": "not_checked_this_run"
     },
-    "2359": {
+    "2348": {
       "status": "not_checked_this_run"
     },
-    "2360": {
+    "2349": {
       "status": "not_checked_this_run"
     },
-    "2362": {
+    "2351": {
       "status": "not_checked_this_run"
     },
-    "2363": {
+    "2352": {
       "status": "not_checked_this_run"
     },
-    "2364": {
+    "2353": {
       "status": "not_checked_this_run"
     },
-    "2365": {
+    "2354": {
       "status": "not_checked_this_run"
     },
-    "2367": {
+    "2355": {
       "status": "not_checked_this_run"
     },
-    "2368": {
-      "status": "not_checked_this_run"
-    },
-    "2369": {
+    "2356": {
       "status": "not_checked_this_run"
     },
     "2371": {
