@@ -1,22 +1,27 @@
 {
   "version": "2.9C",
-  "generated_at_taipei": "2026-12-10T08:58:27+08:00",
+  "generated_at_taipei": "2026-12-11T11:28:27+08:00",
   "stocks_observed": 1874,
-  "fresh_records": 1064,
+  "fresh_records": 1873,
   "sources": {
     "上市": {
       "status": "ok",
       "rows": 1064,
       "excluded_or_missing": 0,
       "report_dates": [
-        "2026-12-09"
+        "2026-12-10"
       ],
-      "sha256": "3782c08f4868fd2cd2900f706ff44219bed5a66c6525d04a5465f04e7c782575",
-      "url": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261209&selectType=ALL&response=json"
+      "sha256": "84af286196120949d0b5ec190cf4840ba00918fb63107e169365f26026c9cfbc",
+      "url": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261210&selectType=ALL&response=json"
     },
     "上櫃": {
-      "status": "stale_backup",
-      "reason": "The read operation timed out",
+      "status": "ok",
+      "rows": 809,
+      "excluded_or_missing": 0,
+      "report_dates": [
+        "2026-12-10"
+      ],
+      "sha256": "a91252d552060a9d8dc4a1b35caa8760a4a56fb902f0d37166c1d5750a899b95",
       "url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_margin_balance"
     }
   },

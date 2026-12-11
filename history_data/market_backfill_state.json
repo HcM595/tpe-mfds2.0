@@ -3,7 +3,7 @@
   "attempted_weekdays": 281,
   "failed_dates": [],
   "notes": "逐日回補；交易所無資料日不產生行情",
-  "range_start": "2025-11-09",
-  "asof": "2026-12-09",
+  "range_start": "2025-11-10",
+  "asof": "2026-12-10",
   "reached_start": true
 }
