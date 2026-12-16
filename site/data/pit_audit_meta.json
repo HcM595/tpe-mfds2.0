@@ -2,32 +2,32 @@
   "version": "2.4B",
   "status": "ok",
   "note_status": "ok表示稽核成功產出，不代表通過嚴格回測",
-  "generated_at_taipei": "2026-12-16T12:46:02+08:00",
-  "audited_snapshot_id": "20261216T044559971805Z-run49720618741-attempt1",
-  "first_seen_snapshot_id": "20261216T044559971805Z-run49720618741-attempt1",
-  "signal_first_observed_at_utc": "2026-12-16T04:45:59.971805Z",
+  "generated_at_taipei": "2026-12-17T03:57:24+08:00",
+  "audited_snapshot_id": "20261216T195723407012Z-run49890257723-attempt1",
+  "first_seen_snapshot_id": "20261216T195723407012Z-run49890257723-attempt1",
+  "signal_first_observed_at_utc": "2026-12-16T19:57:23.407012Z",
   "audited_source_dates": [
-    "2026-12-15"
+    "2026-12-16"
   ],
-  "snapshot_index_total": 165,
-  "unique_signal_fingerprints": 47,
+  "snapshot_index_total": 166,
+  "unique_signal_fingerprints": 48,
   "repeated_signal_snapshots": 118,
   "snapshot_integrity": "indexed_sha256_and_archived_source_hashes_verified",
-  "candidate_rows": 43,
-  "eligible_ranked": 41,
+  "candidate_rows": 50,
+  "eligible_ranked": 48,
   "forward_observation_status_counts": {
-    "可前瞻觀察_仍需來源核實": 41,
+    "可前瞻觀察_仍需來源核實": 48,
     "不列入_非有效排名": 2
   },
   "strict_historical_backtest_eligible": 0,
   "manual_holder_anomaly_count": 0,
   "manual_holder_anomalies": [],
   "flow_arithmetic_status_counts": {
-    "五日算術核對一致": 41,
+    "五日算術核對一致": 48,
     "未排名_不核對": 2
   },
   "holder_arithmetic_status_counts": {
-    "四週算術核對一致_公布時間未確認": 41,
+    "四週算術核對一致_公布時間未確認": 48,
     "未排名_不核對": 2
   },
   "source_time_metadata": {

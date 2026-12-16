@@ -1,10 +1,10 @@
 {
   "version": "2.9E",
-  "generated_at_taipei": "2026-12-16T12:48:43+08:00",
+  "generated_at_taipei": "2026-12-17T03:59:33+08:00",
   "valuation_stocks": 1983,
   "valuation_peer_comparable": 1539,
   "governance_stocks": 1992,
-  "chair_ceo_concurrent_count": 443,
+  "chair_ceo_concurrent_count": 442,
   "sources": {
     "上市_valuation": {
       "status": "ok",
@@ -16,10 +16,13 @@
       ]
     },
     "上櫃_valuation": {
-      "status": "stale_backup",
-      "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_peratio_analysis",
+      "status": "ok",
       "rows": 897,
-      "reason": "The read operation timed out"
+      "source_sha256": "a14b275c1aabe9cd9e31d66e00ad588d45e69538e40fbe1d51b596b8893d83a5",
+      "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_peratio_analysis",
+      "source_dates": [
+        "2026-12-16"
+      ]
     },
     "上市_governance": {
       "status": "ok",
@@ -33,10 +36,10 @@
     "上櫃_governance": {
       "status": "ok",
       "rows": 900,
-      "source_sha256": "7be66349a1e2ef1788cf008c26ef0586c6b81a58d5b53208cbac3a16c325f4cd",
+      "source_sha256": "2f2679d2296cdb3c9e0ec2a855eaaccdc21500b0a14df584e3165387bb664a47",
       "source_url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap33_O",
       "source_dates": [
-        "2026-12-15"
+        "2026-12-16"
       ]
     }
   },

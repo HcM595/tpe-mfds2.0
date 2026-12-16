@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-15",
+  "asof": "2026-12-16",
   "source": "TWSE/TPEx official",
   "note": "此為行情下載診斷，不表示歷史資料完整；價格尚未除權息還原。",
   "featured": {
@@ -10,7 +10,7 @@
       "failed_months": [
         {
           "month": "2026-12",
-          "reason": "TPEx modern: TPEx modern month response has no validated price rows (schema/empty/month error); TPEx legacy: Expecting value: line 1 column 1 (char 0)"
+          "reason": "TPEx modern: TPEx modern month response has no validated price rows (schema/empty/month error); TPEx legacy: <urlopen error _ssl.c:994: The handshake operation timed out>"
         },
         {
           "month": "2026-11",

@@ -1,52 +1,52 @@
 {
   "version": "2.4A",
   "status": "ok",
-  "updated_at_utc": "2026-12-16T04:45:59.971805Z",
-  "snapshot_id": "20261216T044559971805Z-run49720618741-attempt1",
-  "snapshot_path": "signal_archive/2026/12/16/20261216T044559971805Z-run49720618741-attempt1/snapshot.json",
+  "updated_at_utc": "2026-12-16T19:57:23.407012Z",
+  "snapshot_id": "20261216T195723407012Z-run49890257723-attempt1",
+  "snapshot_path": "signal_archive/2026/12/17/20261216T195723407012Z-run49890257723-attempt1/snapshot.json",
   "latest_snapshot": {
-    "snapshot_id": "20261216T044559971805Z-run49720618741-attempt1",
-    "snapshot_sha256": "72e2a52a3acb30c57c4b9b3b9d8a7ee4733d4f56fee25308ac30ace48b02866e",
-    "captured_at_utc": "2026-12-16T04:45:59.971805Z",
+    "snapshot_id": "20261216T195723407012Z-run49890257723-attempt1",
+    "snapshot_sha256": "24dd5634e24d3129df1b73c96939e74dd9a9094f24669d63cdb941ec663cac60",
+    "captured_at_utc": "2026-12-16T19:57:23.407012Z",
     "source_price_dates": [
-      "2026-12-15"
+      "2026-12-16"
     ],
-    "eligible_ranked": 41,
-    "eligible_verified": 41,
-    "signal_fingerprint": "62fce3e8e8f0d2168944e450809253e43ab431c903b12217c604e4fd7100452b",
-    "snapshot_path": "signal_archive/2026/12/16/20261216T044559971805Z-run49720618741-attempt1/snapshot.json",
-    "first_seen_snapshot_id": "20261216T044559971805Z-run49720618741-attempt1",
+    "eligible_ranked": 48,
+    "eligible_verified": 48,
+    "signal_fingerprint": "4861a91715a63233f6084e39ba6865dc32d20a74a2ebcda058614498fad3823b",
+    "snapshot_path": "signal_archive/2026/12/17/20261216T195723407012Z-run49890257723-attempt1/snapshot.json",
+    "first_seen_snapshot_id": "20261216T195723407012Z-run49890257723-attempt1",
     "same_signal_as_earlier_snapshot": false
   },
-  "snapshots_total": 165,
-  "unique_signal_fingerprints": 47,
+  "snapshots_total": 166,
+  "unique_signal_fingerprints": 48,
   "repeated_signal_snapshots": 118,
   "summary": {
-    "rank_candidates": 43,
-    "eligible_ranked": 41,
-    "eligible_verified": 41,
+    "rank_candidates": 50,
+    "eligible_ranked": 48,
+    "eligible_verified": 48,
     "nonranked_candidates": 2,
     "source_price_dates": [
-      "2026-12-15"
+      "2026-12-16"
     ],
     "rank_status_counts": {
-      "可排名": 41,
+      "可排名": 48,
       "未納入": 2
     },
     "technical_status_counts": {
-      "部分確認": 20,
-      "三項確認": 5,
-      "尚未確認": 16
+      "部分確認": 32,
+      "尚未確認": 8,
+      "三項確認": 8
     },
     "holder_structure_counts": {
-      "雙級距增加": 12,
-      "持股結構分歧": 28,
-      "單級距增加，另一級距持平": 1
+      "雙級距增加": 19,
+      "持股結構分歧": 27,
+      "單級距增加，另一級距持平": 2
     },
     "source_generated_at_taipei": {
-      "chip_rank": "2026-12-16T12:45:58.659158+08:00",
-      "tech_crosscheck": "2026-12-16T12:45:59+08:00",
-      "official_meta": "2026-12-16T12:44:27+08:00"
+      "chip_rank": "2026-12-17T03:57:22.553011+08:00",
+      "tech_crosscheck": "2026-12-17T03:57:23+08:00",
+      "official_meta": "2026-12-17T03:55:15+08:00"
     }
   },
   "note": "快照在GitHub與GitHub Pages中保留，不可修改或回填過去首次觀測時間。source_published_at未知；首次封存時間不等於來源公告時間。"

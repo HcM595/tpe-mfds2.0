@@ -1,12 +1,12 @@
 {
   "version": "2.9R",
-  "reviewed_factor_rows": 5847,
-  "unique_stocks": 1949,
-  "archived_events": 7791,
+  "reviewed_factor_rows": 5889,
+  "unique_stocks": 1963,
+  "archived_events": 7865,
   "subject_categories": {
-    "other_corporate_disclosure": 2301,
-    "general_financial_statement_topic": 1659,
-    "unclassified_material_event": 3746,
+    "other_corporate_disclosure": 2327,
+    "general_financial_statement_topic": 1660,
+    "unclassified_material_event": 3793,
     "explicit_monthly_revenue_topic": 85
   },
   "subject_only_candidate_links": 85,
