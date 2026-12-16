@@ -1,9 +1,9 @@
 {
   "version": "2.8D",
-  "generated_at_taipei": "2026-12-15T15:41:21+08:00",
-  "stocks": 1954,
-  "ref20_available": 1794,
-  "ref60_available": 1691,
+  "generated_at_taipei": "2026-12-16T12:46:43+08:00",
+  "stocks": 1949,
+  "ref20_available": 1789,
+  "ref60_available": 1687,
   "revenue_observed": 1931,
   "period_definition": "價格快照日之前完整20／60個市場觀察日之最高及最低原始收盤價；不包含當天",
   "drawdown_definition": "在截至今日共21／61個連續市場觀察日內，原始收盤價的最大峰谷跌幅（非最大真實成交回撤）",

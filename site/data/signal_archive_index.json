@@ -1,8 +1,8 @@
 {
   "version": "2.4A",
   "note": "同一訊號指紋的重跑要去重；每份來源快照保留原始封存時間，不覆寫舊檔。",
-  "snapshots_total": 164,
-  "unique_signal_fingerprints": 46,
+  "snapshots_total": 165,
+  "unique_signal_fingerprints": 47,
   "repeated_signal_snapshots": 118,
   "snapshots": [
     {
@@ -2299,6 +2299,20 @@
       "signal_fingerprint": "7c8ba8fad4d8e51c0a7c18f91fb4217cd630ecebee180985b170158701efe39f",
       "snapshot_path": "signal_archive/2026/12/15/20261215T073956254239Z-run49489726662-attempt1/snapshot.json",
       "first_seen_snapshot_id": "20261215T073956254239Z-run49489726662-attempt1",
+      "same_signal_as_earlier_snapshot": false
+    },
+    {
+      "snapshot_id": "20261216T044559971805Z-run49720618741-attempt1",
+      "snapshot_sha256": "72e2a52a3acb30c57c4b9b3b9d8a7ee4733d4f56fee25308ac30ace48b02866e",
+      "captured_at_utc": "2026-12-16T04:45:59.971805Z",
+      "source_price_dates": [
+        "2026-12-15"
+      ],
+      "eligible_ranked": 41,
+      "eligible_verified": 41,
+      "signal_fingerprint": "62fce3e8e8f0d2168944e450809253e43ab431c903b12217c604e4fd7100452b",
+      "snapshot_path": "signal_archive/2026/12/16/20261216T044559971805Z-run49720618741-attempt1/snapshot.json",
+      "first_seen_snapshot_id": "20261216T044559971805Z-run49720618741-attempt1",
       "same_signal_as_earlier_snapshot": false
     }
   ]

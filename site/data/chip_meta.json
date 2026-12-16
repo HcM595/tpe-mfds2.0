@@ -1,16 +1,16 @@
 {
   "version": "2.2.1",
-  "generated_at_taipei": "2026-12-15T15:39:21+08:00",
+  "generated_at_taipei": "2026-12-16T12:45:40+08:00",
   "sources": {
     "twse": {
       "status": "ok",
-      "rows": 1062,
-      "latest_date": "2026-12-14"
+      "rows": 1053,
+      "latest_date": "2026-12-15"
     },
     "tpex": {
       "status": "ok",
-      "rows": 766,
-      "latest_date": "2026-12-14"
+      "rows": 758,
+      "latest_date": "2026-12-15"
     },
     "tdcc": {
       "status": "ok",
@@ -20,35 +20,35 @@
   },
   "notes": "同步增持僅為描述性篩選，非預測；歷史集保備份若來源為第三方鏡像須與官方最新快照交叉核對。",
   "backfill": {
-    "asof": "2026-12-14",
+    "asof": "2026-12-15",
     "focus": {
       "8064": {
-        "flow_dates": 71,
-        "latest_flow": "2026-12-14",
+        "flow_dates": 72,
+        "latest_flow": "2026-12-15",
         "holder_weeks": 20,
         "latest_holder": "2026-12-11",
         "ready_for_5d_flow": true,
         "ready_for_4w_holder": true
       },
       "3533": {
-        "flow_dates": 71,
-        "latest_flow": "2026-12-14",
+        "flow_dates": 72,
+        "latest_flow": "2026-12-15",
         "holder_weeks": 20,
         "latest_holder": "2026-12-11",
         "ready_for_5d_flow": true,
         "ready_for_4w_holder": true
       },
       "2330": {
-        "flow_dates": 71,
-        "latest_flow": "2026-12-14",
+        "flow_dates": 72,
+        "latest_flow": "2026-12-15",
         "holder_weeks": 20,
         "latest_holder": "2026-12-11",
         "ready_for_5d_flow": true,
         "ready_for_4w_holder": true
       },
       "2345": {
-        "flow_dates": 71,
-        "latest_flow": "2026-12-14",
+        "flow_dates": 72,
+        "latest_flow": "2026-12-15",
         "holder_weeks": 20,
         "latest_holder": "2026-12-11",
         "ready_for_5d_flow": true,
@@ -57,17 +57,15 @@
     },
     "tdcc_archive": {
       "mode": "unofficial_mirror",
-      "new_weeks": [
-        "2026-12-11"
-      ],
-      "new_rows": 2991,
+      "new_weeks": [],
+      "new_rows": 0,
       "errors": [],
       "repository": "https://github.com/wirelessr/tdcc-opendata-archive"
     },
     "market_history": {
       "twse": {
         "attempted_days": 2,
-        "new_rows": 1062,
+        "new_rows": 1053,
         "no_data_days": [
           "2026-10-26"
         ],
@@ -76,7 +74,7 @@
       },
       "tpex": {
         "attempted_days": 2,
-        "new_rows": 766,
+        "new_rows": 758,
         "no_data_days": [
           "2026-10-26"
         ],
@@ -85,10 +83,10 @@
       }
     }
   },
-  "flow_history_rows": 131762,
+  "flow_history_rows": 133573,
   "holder_history_rows": 59314,
   "stocks_with_chip_records": 2996,
-  "matching_stocks": 47,
-  "ready_stocks": 1890,
+  "matching_stocks": 43,
+  "ready_stocks": 1886,
   "selection_rule": "5個有效法人交易日：外資淨買超>0 且投信淨買超>0；兩期集保持股相隔約28日：400張以上比例增幅>0pp；均需資料未過期。"
 }

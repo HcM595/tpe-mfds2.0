@@ -1,22 +1,22 @@
 {
   "version": "2.8H.1",
-  "generated_at_taipei": "2026-12-15T15:41:35+08:00",
+  "generated_at_taipei": "2026-12-16T12:46:48+08:00",
   "focus_stocks": [
     "8064",
     "3533",
     "2345",
     "2330",
     "2308",
-    "2417",
-    "2420",
-    "2421",
-    "2423",
-    "2424",
-    "2425",
-    "2426",
-    "2427",
-    "2428",
-    "2429"
+    "2430",
+    "2431",
+    "2432",
+    "2433",
+    "2434",
+    "2436",
+    "2438",
+    "2440",
+    "2442",
+    "2444"
   ],
   "priority_stocks": [
     "8064",
@@ -57,55 +57,55 @@
       "report_period": "2026Q3",
       "sha256": "19d3267ea0e5b1cece1ad15e247a17eb5874e5635d5e2ba605e8ed60036f622f"
     },
-    "2417": {
+    "2430": {
       "status": "ok",
       "report_period": "2026Q3",
-      "sha256": "43b54092d9aa86f80183ae9ce29cf0ea88857499afe71fa2c0b6328496dbe020"
+      "sha256": "a6cd1e87916d3cd3f6a8835b22900ab11a6675e77b7c034cf67525a61bb1ea52"
     },
-    "2420": {
+    "2431": {
       "status": "ok",
       "report_period": "2026Q3",
-      "sha256": "a0f7652a06ec7ba542526c440d2b9413369c8897e7932b8cd9c55b2df51cc02f"
+      "sha256": "4e5ce765484d48f6929df18c4ba885a841f44c4ba69e7e9b9054e07feb2de0ef"
     },
-    "2421": {
+    "2432": {
       "status": "ok",
       "report_period": "2026Q3",
-      "sha256": "0c808ec39f8449547da2b45d08f64b5509ef569c5f4cef965503fe0cbaaf1e29"
+      "sha256": "e21b394afc3c5b54047449776609cdec9a66d14d01800b8635a841635cebcc61"
     },
-    "2423": {
+    "2433": {
       "status": "ok",
       "report_period": "2026Q3",
-      "sha256": "a4a5db8f389763b5a4ca15353e10018dfae960ee375bc6203e55123954791402"
+      "sha256": "0b911cc3ad4a49fe1a22b554b07b11f7ea6f35570f24c15f8d47500ca6f52b67"
     },
-    "2424": {
+    "2434": {
       "status": "ok",
       "report_period": "2026Q3",
-      "sha256": "fd9ee48559550da72307463fe785a9ded67074183175a18218ae3f1ed69c7a62"
+      "sha256": "41f24d0e6a867bcd463887d50452dcec8f82a15dcf85a708254c42c502be80de"
     },
-    "2425": {
+    "2436": {
       "status": "ok",
       "report_period": "2026Q3",
-      "sha256": "7eabaa5d3ff945702c7987611bf37e95920c288e55b418be9642836a9ed5dc62"
+      "sha256": "3a9e59086824b5f3689b7e7a3c29e663c1fed857d4123b1083942a0f46bacaa2"
     },
-    "2426": {
+    "2438": {
       "status": "ok",
       "report_period": "2026Q3",
-      "sha256": "f4acc73931967326762db858b8f61494b0a6898ae34f5a001d98d3b1c2c2cd85"
+      "sha256": "8734a0a43e23e7292528315a27a69e083aba877aca644a717cf8bed52bed60f6"
     },
-    "2427": {
+    "2440": {
       "status": "ok",
       "report_period": "2026Q3",
-      "sha256": "623cff4c731c31d9e37d2051286178e00b6248f5ca81e332291ab0793bc4a9f6"
+      "sha256": "85096a29ab579a9e4b199ce9685a66119720d30dc03888ad69f10138ee10eb3c"
     },
-    "2428": {
+    "2442": {
       "status": "ok",
       "report_period": "2026Q3",
-      "sha256": "4b9f26d7e31c6c41d460459cc182cecb10c1a35cb4aea8f4fc88eb4e39ebedce"
+      "sha256": "e03437f788e483e5a3c2307cd623e0f8bcf77ed9d1a9157dfe8b6fd580f9315a"
     },
-    "2429": {
+    "2444": {
       "status": "ok",
       "report_period": "2026Q3",
-      "sha256": "09ea2e8073bf901199271f9100c33bc836c85c8aa32a33c3ffc69242714e2eb0"
+      "sha256": "50e2e18290756dd67cb024f5d31c9bb201582a8c57bbd7ed66578396a1da55fd"
     },
     "1101": {
       "status": "not_checked_this_run",
@@ -1595,57 +1595,57 @@
       "status": "not_checked_this_run",
       "report_period": "2026Q3"
     },
+    "2417": {
+      "status": "not_checked_this_run",
+      "report_period": "2026Q3"
+    },
     "2419": {
       "status": "not_checked_this_run",
       "report_period": "2026Q3"
     },
-    "2430": {
+    "2420": {
       "status": "not_checked_this_run",
-      "report_period": "2026Q2"
+      "report_period": "2026Q3"
     },
-    "2431": {
+    "2421": {
       "status": "not_checked_this_run",
-      "report_period": "2026Q2"
+      "report_period": "2026Q3"
     },
-    "2432": {
+    "2423": {
       "status": "not_checked_this_run",
-      "report_period": "2026Q2"
+      "report_period": "2026Q3"
     },
-    "2433": {
+    "2424": {
       "status": "not_checked_this_run",
-      "report_period": "2026Q2"
+      "report_period": "2026Q3"
     },
-    "2434": {
+    "2425": {
       "status": "not_checked_this_run",
-      "report_period": "2026Q2"
+      "report_period": "2026Q3"
     },
-    "2436": {
+    "2426": {
       "status": "not_checked_this_run",
-      "report_period": "2026Q2"
+      "report_period": "2026Q3"
     },
-    "2438": {
+    "2427": {
       "status": "not_checked_this_run",
-      "report_period": "2026Q2"
+      "report_period": "2026Q3"
+    },
+    "2428": {
+      "status": "not_checked_this_run",
+      "report_period": "2026Q3"
+    },
+    "2429": {
+      "status": "not_checked_this_run",
+      "report_period": "2026Q3"
     },
     "2439": {
       "status": "not_checked_this_run",
       "report_period": "2026Q3"
     },
-    "2440": {
-      "status": "not_checked_this_run",
-      "report_period": "2026Q2"
-    },
     "2441": {
       "status": "not_checked_this_run",
       "report_period": "2026Q3"
-    },
-    "2442": {
-      "status": "not_checked_this_run",
-      "report_period": "2026Q2"
-    },
-    "2444": {
-      "status": "not_checked_this_run",
-      "report_period": "2026Q2"
     },
     "2449": {
       "status": "not_checked_this_run",

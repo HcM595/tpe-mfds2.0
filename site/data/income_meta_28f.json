@@ -1,6 +1,6 @@
 {
   "version": "2.8F",
-  "generated_at_taipei": "2026-12-15T15:41:21+08:00",
+  "generated_at_taipei": "2026-12-16T12:46:43+08:00",
   "rows": 1946,
   "markets": {
     "上市": {
@@ -8,14 +8,16 @@
       "rows": 1053,
       "latest_period": "2026Q3",
       "source": "https://openapi.twse.com.tw/v1/opendata/t187ap06_L_ci",
-      "sha256": "611508c78294eeabd4de7caebbc9fc8248c074cdf0515630cb61b6c638fd3ae0",
+      "sha256": "51a9df523b7888e9772bf859adc6addc9e6e1fa4c95be1860fe6808a6b4d8ac3",
       "excluded": {}
     },
     "上櫃": {
-      "status": "stale_backup",
+      "status": "ok",
       "rows": 893,
+      "latest_period": "2026Q3",
       "source": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap06_O_ci",
-      "reason": "HTTP Error 525: <none>"
+      "sha256": "32c20fa85c199e8539ee9cc033f13642245ef5e5adc60cbba87c9f6b8f460c14",
+      "excluded": {}
     }
   },
   "industry_coverage": "僅一般業(ci)；金融、證券、金控、保險、異業尚未串接",

@@ -1,12 +1,12 @@
 {
   "version": "2.8C",
-  "generated_at_taipei": "2026-12-15T15:40:57+08:00",
-  "total_rows": 1969,
+  "generated_at_taipei": "2026-12-16T12:46:35+08:00",
+  "total_rows": 1974,
   "markets": {
     "上市": {
       "status": "ok",
-      "rows": 1076,
-      "source_hash": "a315577c570272ef51f08ef214e69f7a925c13fb53f8898144e4407f5f4e1f1d",
+      "rows": 1081,
+      "source_hash": "3d24311d9080415b362d34d8a4c0894aa90ca5863ac26bcff89a927ab7e18fe7",
       "latest_period": "2026-11",
       "source": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
       "excluded": {
@@ -14,10 +14,14 @@
       }
     },
     "上櫃": {
-      "status": "stale_backup",
+      "status": "ok",
       "rows": 893,
+      "source_hash": "d5d89c362e9ef54756c9924b797ddcadd23b7cfbb94a0adc6ebaee2a50343783",
+      "latest_period": "2026-11",
       "source": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O",
-      "reason": "HTTP Error 520: <none>"
+      "excluded": {
+        "invalid_period_release_or_revenue": 7
+      }
     }
   },
   "revenue_unit": "新台幣千元；不得直接當作元",
