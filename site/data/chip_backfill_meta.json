@@ -1,19 +1,19 @@
 {
   "version": "2.2.1",
-  "asof": "2026-12-17",
-  "created_at_taipei": "2026-12-18T00:32:52+08:00",
+  "asof": "2026-12-18",
+  "created_at_taipei": "2026-12-19T00:15:02+08:00",
   "notes": "下載空值與市場休市分別紀錄；歷史TDCC來源為非官方鏡像，非集保直接提供歷史API。",
   "market_history": {
     "twse": {
       "attempted_days": 1,
-      "new_rows": 1066,
+      "new_rows": 1083,
       "no_data_days": [],
       "errors": [],
       "status": "ok"
     },
     "tpex": {
       "attempted_days": 1,
-      "new_rows": 767,
+      "new_rows": 764,
       "no_data_days": [],
       "errors": [],
       "status": "ok"
@@ -28,38 +28,38 @@
   },
   "focus": {
     "8064": {
-      "flow_dates": 74,
-      "latest_flow": "2026-12-17",
+      "flow_dates": 75,
+      "latest_flow": "2026-12-18",
       "holder_weeks": 20,
       "latest_holder": "2026-12-11",
       "ready_for_5d_flow": true,
       "ready_for_4w_holder": true
     },
     "3533": {
-      "flow_dates": 74,
-      "latest_flow": "2026-12-17",
+      "flow_dates": 75,
+      "latest_flow": "2026-12-18",
       "holder_weeks": 20,
       "latest_holder": "2026-12-11",
       "ready_for_5d_flow": true,
       "ready_for_4w_holder": true
     },
     "2330": {
-      "flow_dates": 74,
-      "latest_flow": "2026-12-17",
+      "flow_dates": 75,
+      "latest_flow": "2026-12-18",
       "holder_weeks": 20,
       "latest_holder": "2026-12-11",
       "ready_for_5d_flow": true,
       "ready_for_4w_holder": true
     },
     "2345": {
-      "flow_dates": 74,
-      "latest_flow": "2026-12-17",
+      "flow_dates": 75,
+      "latest_flow": "2026-12-18",
       "holder_weeks": 20,
       "latest_holder": "2026-12-11",
       "ready_for_5d_flow": true,
       "ready_for_4w_holder": true
     }
   },
-  "flow_history_rows": 137257,
+  "flow_history_rows": 139104,
   "holder_history_rows": 59314
 }
