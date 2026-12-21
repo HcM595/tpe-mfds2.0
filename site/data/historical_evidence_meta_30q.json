@@ -1,16 +1,16 @@
 {
   "version": "3.0Q",
-  "generated_at_utc": "2026-12-18T16:16:55.324831Z",
+  "generated_at_utc": "2026-12-21T19:49:59.292479Z",
   "status": "verified_raw_archives_model_blocked",
   "source_index": "signal_archive_index.json",
-  "snapshots_in_index": 168,
-  "unique_first_captured_price_sessions": 39,
+  "snapshots_in_index": 169,
+  "unique_first_captured_price_sessions": 40,
   "first_price_session": "2026-10-21",
-  "last_price_session": "2026-12-18",
-  "stock_session_observations": 2278,
-  "eligible_technical_observations": 2043,
-  "eligible_institutional_5d_observations": 2278,
-  "eligible_holder_4w_observations": 2278,
+  "last_price_session": "2026-12-21",
+  "stock_session_observations": 2347,
+  "eligible_technical_observations": 2100,
+  "eligible_institutional_5d_observations": 2347,
+  "eligible_holder_4w_observations": 2347,
   "daily_stock_coverage": [
     {
       "price_session": "2026-10-21",
@@ -167,6 +167,10 @@
     {
       "price_session": "2026-12-18",
       "rows": 55
+    },
+    {
+      "price_session": "2026-12-21",
+      "rows": 69
     }
   ],
   "snapshot_reference": [
@@ -403,6 +407,12 @@
       "snapshot_id": "20261218T161603088582Z-run50335327306-attempt1",
       "captured_at_utc": "2026-12-18T16:16:03.088582Z",
       "snapshot_sha256": "8ceecfa985c415b03e68595218c032c4ec70c2a6905dd127d53384bf790ea6ac"
+    },
+    {
+      "price_session": "2026-12-21",
+      "snapshot_id": "20261221T194944200524Z-run50884375921-attempt1",
+      "captured_at_utc": "2026-12-21T19:49:44.200524Z",
+      "snapshot_sha256": "b46d41438bccf990f34f34df16047eed12624888d8403c362a51537110873ab1"
     }
   ],
   "strict_validation": {
@@ -450,8 +460,8 @@
     },
     "pass_count": 0,
     "required_count": 9,
-    "unique_price_sessions": 39,
-    "recorded_observations": 2278,
+    "unique_price_sessions": 40,
+    "recorded_observations": 2347,
     "note": "這是正式驗證資格稽核，不是回測結果；資料可讀不代表可據以交易。"
   },
   "first_seen_timing_certified": false,

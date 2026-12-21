@@ -1,10 +1,10 @@
 {
   "version": "2.8I",
-  "generated_at_taipei": "2026-12-19T00:17:47+08:00",
+  "generated_at_taipei": "2026-12-22T03:50:44+08:00",
   "observations": 568,
   "checked": 15,
-  "fresh_success": 14,
-  "fresh_ytd_unit_period_aligned": 14,
+  "fresh_success": 15,
+  "fresh_ytd_unit_period_aligned": 15,
   "income_report_ytd": "從MOPS第6欄提取當年年初累計本期淨利；第2欄為單季，不混用",
   "amount_unit": "只有逐股MOPS原始表有唯一明確新台幣仟元標頭時才核實",
   "per_stock": {
@@ -19,8 +19,9 @@
       "period_aligned": true
     },
     "2345": {
-      "status": "stale_backup",
-      "reason": "<urlopen error timed out>"
+      "status": "ok",
+      "income_unit_verified": true,
+      "period_aligned": true
     },
     "2330": {
       "status": "ok",
@@ -32,52 +33,52 @@
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2459": {
+    "2474": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2460": {
+    "2476": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2461": {
+    "2477": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2462": {
+    "2478": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2464": {
+    "2481": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2465": {
+    "2482": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2466": {
+    "2483": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2468": {
+    "2484": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2471": {
+    "2485": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2472": {
+    "2486": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
@@ -1168,40 +1169,40 @@
     "2458": {
       "status": "not_checked_this_run"
     },
+    "2459": {
+      "status": "not_checked_this_run"
+    },
+    "2460": {
+      "status": "not_checked_this_run"
+    },
+    "2461": {
+      "status": "not_checked_this_run"
+    },
+    "2462": {
+      "status": "not_checked_this_run"
+    },
+    "2464": {
+      "status": "not_checked_this_run"
+    },
+    "2465": {
+      "status": "not_checked_this_run"
+    },
+    "2466": {
+      "status": "not_checked_this_run"
+    },
     "2467": {
       "status": "not_checked_this_run"
     },
-    "2474": {
+    "2468": {
       "status": "not_checked_this_run"
     },
-    "2476": {
+    "2471": {
       "status": "not_checked_this_run"
     },
-    "2477": {
-      "status": "not_checked_this_run"
-    },
-    "2478": {
+    "2472": {
       "status": "not_checked_this_run"
     },
     "2480": {
-      "status": "not_checked_this_run"
-    },
-    "2481": {
-      "status": "not_checked_this_run"
-    },
-    "2482": {
-      "status": "not_checked_this_run"
-    },
-    "2483": {
-      "status": "not_checked_this_run"
-    },
-    "2484": {
-      "status": "not_checked_this_run"
-    },
-    "2485": {
-      "status": "not_checked_this_run"
-    },
-    "2486": {
       "status": "not_checked_this_run"
     },
     "2488": {
