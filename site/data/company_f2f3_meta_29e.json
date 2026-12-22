@@ -1,46 +1,43 @@
 {
   "version": "2.9E",
-  "generated_at_taipei": "2026-12-22T03:51:26+08:00",
+  "generated_at_taipei": "2026-12-23T01:38:11+08:00",
   "valuation_stocks": 1990,
   "valuation_peer_comparable": 1546,
-  "governance_stocks": 1999,
+  "governance_stocks": 1998,
   "chair_ceo_concurrent_count": 443,
   "sources": {
     "上市_valuation": {
       "status": "ok",
       "rows": 1091,
-      "source_sha256": "49dd2e7f51edc10edec1d76432c82a67e302fdf55e792d241396b28311501a5a",
+      "source_sha256": "c7084cfc4d2c91b198148459b4bab873aca19a75f69554febac49c98acb0f6ea",
       "source_url": "https://openapi.twse.com.tw/v1/exchangeReport/BWIBBU_ALL",
       "source_dates": [
-        "2026-12-18"
+        "2026-12-21"
       ]
     },
     "上櫃_valuation": {
       "status": "ok",
       "rows": 899,
-      "source_sha256": "47f3f9b6c3d0d75cc39d54f3f74bd6935b0e10c62bb1f6a4c897c837d42abc81",
+      "source_sha256": "1f9e9c032c4e94204ac2fbd063ca84c5e30fd17a89ce7a95409f0f154a73733d",
       "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_peratio_analysis",
       "source_dates": [
-        "2026-12-21"
+        "2026-12-22"
       ]
     },
     "上市_governance": {
       "status": "ok",
-      "rows": 1096,
-      "source_sha256": "d5c0dd1fc4250369a2bddce2f5ab78f3bf7e1f163beaf58133ed786f5a5273b9",
+      "rows": 1095,
+      "source_sha256": "474e409c63a9cb5c146b65e270d72edbd01b265897e946cd53cf1d8354ed075a",
       "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap33_L",
-      "source_dates": [
-        "2026-12-20"
-      ]
-    },
-    "上櫃_governance": {
-      "status": "ok",
-      "rows": 903,
-      "source_sha256": "cab20404ffa1e541401d37aa93f6be871c384cfb80e7f17adbfd9e3fc3b96c11",
-      "source_url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap33_O",
       "source_dates": [
         "2026-12-21"
       ]
+    },
+    "上櫃_governance": {
+      "status": "stale_backup",
+      "source_url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap33_O",
+      "rows": 903,
+      "reason": "HTTP Error 525: <none>"
     }
   },
   "min_same_sector_peer_sample": 5,

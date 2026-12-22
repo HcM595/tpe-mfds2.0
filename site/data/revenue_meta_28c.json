@@ -1,15 +1,16 @@
 {
   "version": "2.8C",
-  "generated_at_taipei": "2026-12-22T03:50:07+08:00",
-  "total_rows": 1982,
+  "generated_at_taipei": "2026-12-23T01:36:30+08:00",
+  "total_rows": 1981,
   "markets": {
     "上市": {
       "status": "ok",
-      "rows": 1089,
+      "rows": 1088,
       "source_hash": "2b189d647b7f4b910a83b171246efbfb5f93e6c4007092a5eeddeaf43a70a219",
       "latest_period": "2026-11",
       "source": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
       "excluded": {
+        "not_in_market_master": 1,
         "invalid_period_release_or_revenue": 1
       }
     },

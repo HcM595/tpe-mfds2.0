@@ -1,21 +1,21 @@
 {
   "version": "2.5B.2",
   "status": "audit_warnings",
-  "generated_at_taipei": "2026-12-22T03:50:00+08:00",
+  "generated_at_taipei": "2026-12-23T01:36:12+08:00",
   "start_date": "2026-01-01",
-  "price_cutoff": "2026-12-21",
+  "price_cutoff": "2026-12-22",
   "requested_market_month_pairs": 24,
   "attempted_market_month_pairs": 24,
   "market_month_pairs_with_observed_events": 24,
-  "observed_historical_event_rows": 1671,
-  "distinct_stocks_in_observations": 383,
-  "stocks_with_at_least_one_observed_historical_event": 358,
+  "observed_historical_event_rows": 1674,
+  "distinct_stocks_in_observations": 391,
+  "stocks_with_at_least_one_observed_historical_event": 364,
   "requested_new_month_windows": 1,
   "archive_sha256_failures": 0,
-  "source_attempts_unverified": 29,
+  "source_attempts_unverified": 30,
   "event_revision_conflicts": 0,
   "warnings": [
-    "歷史來源曾有 29 次失敗或無法證明空結果，需後續重試"
+    "歷史來源曾有 30 次失敗或無法證明空結果，需後續重試"
   ],
   "historical_export_legacy_snapshots": 1,
   "field_semantics_verified_from_provider_catalog": true,

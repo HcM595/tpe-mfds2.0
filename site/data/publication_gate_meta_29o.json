@@ -1,6 +1,6 @@
 {
   "version": "2.9O",
-  "universe_stocks": 1966,
+  "universe_stocks": 1946,
   "cutoff": "價格基準日 00:00 Asia/Taipei（嚴格小於）",
   "clock_gate_pass": {
     "F2": 0,
@@ -9,22 +9,24 @@
   },
   "blocker_counts": {
     "F2": {
-      "first_seen_after_cutoff": 1960,
-      "official_publication_unverified": 1966,
-      "source_authorization_missing": 1966,
+      "first_seen_after_cutoff": 1940,
+      "official_publication_unverified": 1946,
+      "source_authorization_missing": 1946,
       "missing_report_day": 6,
       "first_seen_unverified": 6
     },
     "F3": {
-      "first_seen_after_cutoff": 1966,
-      "official_publication_unverified": 1966,
-      "source_authorization_missing": 1966
+      "first_seen_after_cutoff": 1945,
+      "official_publication_unverified": 1946,
+      "source_authorization_missing": 1946,
+      "missing_report_day": 1,
+      "first_seen_unverified": 1
     },
     "REVENUE": {
-      "official_publication_unverified": 1966,
-      "source_authorization_missing": 1966,
-      "missing_report_day": 17,
-      "first_seen_unverified": 17
+      "official_publication_unverified": 1946,
+      "source_authorization_missing": 1946,
+      "missing_report_day": 18,
+      "first_seen_unverified": 18
     }
   },
   "model_scoring_enabled": false,

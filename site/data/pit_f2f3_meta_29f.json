@@ -1,16 +1,19 @@
 {
   "version": "2.9F",
-  "generated_at_taipei": "2026-12-22T03:51:31+08:00",
-  "whole_universe_stocks": 1966,
-  "source_version_rows": 148790,
-  "new_versions_this_run": 3989,
+  "generated_at_taipei": "2026-12-23T01:38:35+08:00",
+  "whole_universe_stocks": 1946,
+  "source_version_rows": 151875,
+  "new_versions_this_run": 3085,
   "factors": {
     "F2": {
-      "first_observed_after_price_cutoff": 1960,
+      "first_observed_after_price_cutoff": 1940,
       "no_source": 6
     },
     "F3": {
-      "first_observed_after_price_cutoff": 1966
+      "record_missing_provenance": 903,
+      "first_observed_after_price_cutoff": 1087,
+      "no_source": 1,
+      "stale_or_unverified_snapshot": 858
     }
   },
   "three_clock_policy": {
