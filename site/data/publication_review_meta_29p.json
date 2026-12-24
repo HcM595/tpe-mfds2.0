@@ -1,61 +1,60 @@
 {
   "version": "2.9P",
-  "universe_stocks": 1946,
-  "candidate_rows": 5838,
+  "universe_stocks": 1958,
+  "candidate_rows": 5874,
   "factors": {
     "F2": {
-      "candidates": 1946,
-      "raw_provenance_complete": 1940,
+      "candidates": 1958,
+      "raw_provenance_complete": 1953,
       "verified_company_release_time": 0,
       "historically_usable": 0,
       "blockers": {
-        "first_seen_after_cutoff": 1940,
-        "source_authorization_missing": 1946,
-        "official_publication_unverified": 1946,
-        "individual_company_publication_time_unverified": 1946,
-        "first_seen_unverified": 6,
-        "unverified_official_endpoint": 6,
-        "source_missing": 6,
-        "capture_timestamp_unverified": 6,
-        "missing_report_day": 6,
-        "source_hash_missing_or_invalid": 6
+        "individual_company_publication_time_unverified": 1958,
+        "first_seen_after_cutoff": 1953,
+        "official_publication_unverified": 1958,
+        "source_authorization_missing": 1958,
+        "missing_report_day": 5,
+        "first_seen_unverified": 5,
+        "source_missing": 5,
+        "source_hash_missing_or_invalid": 5,
+        "capture_timestamp_unverified": 5,
+        "unverified_official_endpoint": 5
       }
     },
     "F3": {
-      "candidates": 1946,
-      "raw_provenance_complete": 1087,
+      "candidates": 1958,
+      "raw_provenance_complete": 1957,
       "verified_company_release_time": 0,
       "historically_usable": 0,
       "blockers": {
-        "first_seen_after_cutoff": 1945,
-        "source_authorization_missing": 1946,
-        "official_publication_unverified": 1946,
-        "individual_company_publication_time_unverified": 1946,
-        "first_seen_unverified": 1,
-        "unverified_official_endpoint": 1,
-        "source_missing": 1,
-        "capture_timestamp_unverified": 1,
+        "individual_company_publication_time_unverified": 1958,
+        "first_seen_after_cutoff": 1957,
+        "official_publication_unverified": 1958,
+        "source_authorization_missing": 1958,
         "missing_report_day": 1,
+        "first_seen_unverified": 1,
+        "source_missing": 1,
         "source_hash_missing_or_invalid": 1,
-        "source_status_not_ok": 858
+        "capture_timestamp_unverified": 1,
+        "unverified_official_endpoint": 1
       }
     },
     "REVENUE": {
-      "candidates": 1946,
-      "raw_provenance_complete": 1928,
+      "candidates": 1958,
+      "raw_provenance_complete": 1941,
       "verified_company_release_time": 0,
       "historically_usable": 0,
       "blockers": {
-        "source_authorization_missing": 1946,
-        "official_publication_unverified": 1946,
-        "bulk_snapshot_not_individual_filing": 1928,
-        "individual_company_publication_time_unverified": 1946,
-        "first_seen_unverified": 18,
-        "unverified_official_endpoint": 18,
-        "source_missing": 18,
-        "capture_timestamp_unverified": 18,
-        "missing_report_day": 18,
-        "source_hash_missing_or_invalid": 18
+        "individual_company_publication_time_unverified": 1958,
+        "source_authorization_missing": 1958,
+        "official_publication_unverified": 1958,
+        "bulk_snapshot_not_individual_filing": 1941,
+        "missing_report_day": 17,
+        "first_seen_unverified": 17,
+        "source_missing": 17,
+        "source_hash_missing_or_invalid": 17,
+        "capture_timestamp_unverified": 17,
+        "unverified_official_endpoint": 17
       }
     }
   },

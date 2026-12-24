@@ -1,6 +1,6 @@
 {
   "version": "2.8F",
-  "generated_at_taipei": "2026-12-23T01:36:40+08:00",
+  "generated_at_taipei": "2026-12-25T01:19:03+08:00",
   "rows": 1952,
   "markets": {
     "上市": {
@@ -8,15 +8,17 @@
       "rows": 1056,
       "latest_period": "2026Q3",
       "source": "https://openapi.twse.com.tw/v1/opendata/t187ap06_L_ci",
-      "sha256": "7f7cf0a28094d287db512bc6626e12a334feff3c6721c4fd881c12467eeefabc",
-      "excluded": {}
+      "sha256": "fb37313f76cb2afb39a12c8ebd1203829c83ef538ef327dcdef4717029019b6c",
+      "excluded": {
+        "outside_company_master_or_market": 1
+      }
     },
     "上櫃": {
       "status": "ok",
       "rows": 896,
       "latest_period": "2026Q3",
       "source": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap06_O_ci",
-      "sha256": "8dc6d18e79f1f95e7b8ebeff39cea490e5c57f71ad972d796546e1dfe8532eea",
+      "sha256": "f429bcdfdc7d36b95c7708162bb790dd2010f4b05e6132debd0b746799116fac",
       "excluded": {}
     }
   },

@@ -1,27 +1,27 @@
 {
   "version": "2.9Q",
-  "generated_at_taipei": "2026-12-23T01:38:38+08:00",
-  "events_captured": 8480,
-  "new_events_this_run": 111,
+  "generated_at_taipei": "2026-12-25T01:20:48+08:00",
+  "events_captured": 8696,
+  "new_events_this_run": 216,
   "events_by_market": {
-    "上市": 5452,
-    "上櫃": 3028
+    "上市": 5594,
+    "上櫃": 3102
   },
   "sources": {
     "上市": {
       "status": "ok",
-      "latest_events": 111,
-      "source_sha256": "6cd73ee7848bb5d859030025646f1c3cf74d5a37c09770ff89158f603720896a",
+      "latest_events": 142,
+      "source_sha256": "b750fc9c007eb523adfe27cadcaaa716000624fdb91ca466ff2fc56958ee517b",
       "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
     },
     "上櫃": {
-      "status": "unavailable",
-      "latest_events": 0,
-      "source_url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap04_O",
-      "reason": "HTTP Error 525: <none>"
+      "status": "ok",
+      "latest_events": 74,
+      "source_sha256": "5d0a19d9e0d8a50cc73163f0eec494c021b0ef96882268e61b2aebe1644cca02",
+      "source_url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap04_O"
     }
   },
-  "parseable_source_speech_clock": 8480,
+  "parseable_source_speech_clock": 8696,
   "verified_first_publication_times": 0,
   "events_mapped_to_F2_F3_revenue": 0,
   "historical_factor_eligible": 0,

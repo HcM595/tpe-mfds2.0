@@ -1,13 +1,13 @@
 {
   "version": "3.0R",
-  "generated_at_utc": "2026-12-22T17:36:12.566117Z",
+  "generated_at_utc": "2026-12-24T17:18:50.949778Z",
   "status": "original_sources_verified_no_performance",
-  "source_csv_sha256": "fbfe46bf4fc3a87a114d9f222ec872353c3c169d3a87f1ccd35c9064031a8fc0",
-  "source_historical_meta_sha256": "2a9d43ac7e363aeca03be210a17e7aa645dba103f9d337e0604b849acc379c89",
-  "source_archive_index_sha256": "322c0338cf2cf77723ff641a317e29429f548c6914301af55e4fbfcb859e519a",
-  "source_calendar_sha256": "f3e8ff152b05358bd987cf26d003710539699e64c0490f849c44c8174ce4d529",
+  "source_csv_sha256": "b3ce31fc853f8f42908d594a9909b2398e2080927675fb7e6a71693fd5f7d200",
+  "source_historical_meta_sha256": "1ce8b246f3b2de4dcb70a80d09212b8a08c2de04e35c3e45bffdef438fb01f9c",
+  "source_archive_index_sha256": "8bbe2a26653822e258da94a38af1a8d7991d401be816de7316134ab763b8aedd",
+  "source_calendar_sha256": "9d8b4fcae63fb22dfe7090b9940100f0621f5ddb4b01f5a73067a21d49c464fa",
   "source_market_exceptions_sha256": "75be8f2fd53e419f5e616266536fe36f9d2f71e4156b256ada6ef4b2f2f8cb89",
-  "source_official_closure_30u_sha256": "654844d20db164398c4304299dcecf05ccd5b788da5de7f6cc7eecdcb0dbe7b8",
+  "source_official_closure_30u_sha256": "26770835af57d12e02a54654f0912895f3a84ff3dba6d165563ce714259303f3",
   "independently_documented_cash_market_closures": [
     {
       "market": "上市",
@@ -15,20 +15,20 @@
     }
   ],
   "first_archived_price_date": "2026-10-21",
-  "last_archived_price_date": "2026-12-22",
-  "verified_price_days": 41,
-  "archived_stock_day_records": 2427,
-  "stocks_appearing_in_any_archive": 390,
+  "last_archived_price_date": "2026-12-24",
+  "verified_price_days": 42,
+  "archived_stock_day_records": 2501,
+  "stocks_appearing_in_any_archive": 393,
   "verified_raw_source_rows": {
-    "flow": 2427,
-    "holder": 2427,
-    "tech": 2167
+    "flow": 2501,
+    "holder": 2501,
+    "tech": 2228
   },
   "day_market_status_counts": {
-    "verified_first_capture": 82,
+    "verified_first_capture": 84,
     "verified_original_market_closure": 1,
     "extraordinary_closure_requires_official_source": 1,
-    "unarchived_possible_session": 4
+    "unarchived_possible_session": 6
   },
   "coverage_label": "此為首次封存候選資料的價格日覆蓋盤點，非官方確認的逐日交易日曆",
   "candidate_stock_warning": "未列入封存候選不代表該股票沒有行情或法人沒有買賣",

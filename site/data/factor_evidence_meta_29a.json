@@ -1,6 +1,6 @@
 {
   "version": "2.9F",
-  "generated_at_taipei": "2026-12-23T01:38:38+08:00",
+  "generated_at_taipei": "2026-12-25T01:20:47+08:00",
   "model": "TPE-MFDS original M1-M3 I1-I3 F1-F3 S1-S3; two engines A/B",
   "macro_observation_status": {
     "ndc": "ok",
@@ -15,81 +15,81 @@
   "price_after_asof_excluded_from_eligibility": true,
   "retail_investor_sentiment_verified": false,
   "credit_balance_observations_not_retail_ownership": true,
-  "stocks": 1946,
-  "basic_qualified": 660,
+  "stocks": 1958,
+  "basic_qualified": 658,
   "snapshots_with_archives_later_than_price": 0,
-  "stocks_with_some_descriptive_observation": 1946,
+  "stocks_with_some_descriptive_observation": 1958,
   "per_factor": {
     "M1": {
       "no_data": 0,
       "partial": 0,
-      "descriptive": 1946,
+      "descriptive": 1958,
       "verified": 0
     },
     "M2": {
       "no_data": 0,
-      "partial": 1946,
+      "partial": 1958,
       "descriptive": 0,
       "verified": 0
     },
     "M3": {
       "no_data": 0,
-      "partial": 1946,
+      "partial": 1958,
       "descriptive": 0,
       "verified": 0
     },
     "I1": {
-      "no_data": 1740,
-      "partial": 206,
+      "no_data": 1751,
+      "partial": 207,
       "descriptive": 0,
       "verified": 0
     },
     "I2": {
-      "no_data": 1946,
+      "no_data": 1958,
       "partial": 0,
       "descriptive": 0,
       "verified": 0
     },
     "I3": {
-      "no_data": 29,
+      "no_data": 27,
       "partial": 0,
-      "descriptive": 1917,
+      "descriptive": 1931,
       "verified": 0
     },
     "F1": {
-      "no_data": 18,
-      "partial": 1432,
-      "descriptive": 496,
+      "no_data": 17,
+      "partial": 1439,
+      "descriptive": 502,
       "verified": 0
     },
     "F2": {
-      "no_data": 432,
-      "partial": 1514,
+      "no_data": 437,
+      "partial": 1521,
       "descriptive": 0,
       "verified": 0
     },
     "F3": {
       "no_data": 1,
-      "partial": 1945,
+      "partial": 1957,
       "descriptive": 0,
       "verified": 0
     },
     "S1": {
-      "no_data": 257,
-      "partial": 137,
-      "descriptive": 1552,
+      "no_data": 298,
+      "partial": 114,
+      "descriptive": 1546,
       "verified": 0
     },
     "S2": {
-      "no_data": 111,
-      "partial": 1835,
+      "no_data": 109,
+      "partial": 1849,
       "descriptive": 0,
       "verified": 0
     },
     "S3": {
-      "no_data": 165,
-      "partial": 95,
-      "descriptive": 1686,
+      "no_data": 177,
+      "partial": 94,
+      "descriptive": 1687,
       "verified": 0
     }
   },
