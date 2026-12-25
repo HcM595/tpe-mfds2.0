@@ -1,14 +1,14 @@
 {
   "version": "2.4F",
   "status": "ok_guardrails_active",
-  "generated_at_taipei": "2026-12-25T01:18:48+08:00",
-  "archived_cohorts_total": 53,
+  "generated_at_taipei": "2026-12-26T01:15:18+08:00",
+  "archived_cohorts_total": 54,
   "price_session_groups_total": 42,
-  "multi_version_price_session_groups": 8,
-  "cohorts_in_multi_version_groups": 19,
-  "total_candidate_entries_all_versions": 3237,
-  "total_qualified_entries_all_versions": 2813,
-  "revision_change_rows": 444,
+  "multi_version_price_session_groups": 9,
+  "cohorts_in_multi_version_groups": 21,
+  "total_candidate_entries_all_versions": 3318,
+  "total_qualified_entries_all_versions": 2880,
+  "revision_change_rows": 508,
   "performance_metrics_enabled": false,
   "sample_independence_verified": false,
   "strict_performance_samples_eligible": 0,
@@ -1024,23 +1024,28 @@
         "2026-12-24"
       ],
       "group_key": "2026-12-24",
-      "cohort_versions": 1,
+      "cohort_versions": 2,
       "cohort_ids": [
-        "cohort-5d8b93c30ef4a4fdc115a650"
+        "cohort-5d8b93c30ef4a4fdc115a650",
+        "cohort-22bd4630795d679368ff9275"
       ],
       "qualified_entry_counts": [
-        61
+        61,
+        67
       ],
       "holder_dates_by_version": [
         [
           "2026-12-18"
+        ],
+        [
+          "2026-12-24"
         ]
       ],
-      "shared_symbol_pairs_adjacent": 0,
-      "rank_changes_adjacent": 0,
-      "score_changes_adjacent": 0,
-      "qualification_or_flag_changes_adjacent": 0,
-      "status": "single_version_timing_and_overlap_still_unverified"
+      "shared_symbol_pairs_adjacent": 64,
+      "rank_changes_adjacent": 52,
+      "score_changes_adjacent": 53,
+      "qualification_or_flag_changes_adjacent": 2,
+      "status": "multiple_versions_same_price_session_cannot_count_independently"
     }
   ]
 }

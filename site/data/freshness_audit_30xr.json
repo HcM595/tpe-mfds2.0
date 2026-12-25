@@ -1,15 +1,15 @@
 {
   "version": "3.0X-R",
-  "checked_at_taipei": "2026-12-25T01:20:56.074594+08:00",
+  "checked_at_taipei": "2026-12-26T01:17:04.408111+08:00",
   "status": "observed",
   "market_freshness": {
     "上市": {
       "last_market_date": "2026-12-24",
-      "calendar_days_behind": 1
+      "calendar_days_behind": 2
     },
     "上櫃": {
       "last_market_date": "2026-12-24",
-      "calendar_days_behind": 1
+      "calendar_days_behind": 2
     }
   },
   "historical_unique_sessions": 42,

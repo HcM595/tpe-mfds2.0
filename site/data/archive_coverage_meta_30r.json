@@ -1,13 +1,13 @@
 {
   "version": "3.0R",
-  "generated_at_utc": "2026-12-24T17:18:50.949778Z",
+  "generated_at_utc": "2026-12-25T17:15:22.620400Z",
   "status": "original_sources_verified_no_performance",
   "source_csv_sha256": "b3ce31fc853f8f42908d594a9909b2398e2080927675fb7e6a71693fd5f7d200",
-  "source_historical_meta_sha256": "1ce8b246f3b2de4dcb70a80d09212b8a08c2de04e35c3e45bffdef438fb01f9c",
-  "source_archive_index_sha256": "8bbe2a26653822e258da94a38af1a8d7991d401be816de7316134ab763b8aedd",
-  "source_calendar_sha256": "9d8b4fcae63fb22dfe7090b9940100f0621f5ddb4b01f5a73067a21d49c464fa",
+  "source_historical_meta_sha256": "d8a8111922075787bbf7caec1405476f542e1a5258fb84f5cecc32c297944f15",
+  "source_archive_index_sha256": "85c91ee18a3cc7f0ce907c086a10218b99d2498c760306e75df98c7050b464a1",
+  "source_calendar_sha256": "b6265cfe8c6afa8b776e917a4f37228f30e3d2a6058d57ba193ec9540ab0c478",
   "source_market_exceptions_sha256": "75be8f2fd53e419f5e616266536fe36f9d2f71e4156b256ada6ef4b2f2f8cb89",
-  "source_official_closure_30u_sha256": "26770835af57d12e02a54654f0912895f3a84ff3dba6d165563ce714259303f3",
+  "source_official_closure_30u_sha256": "fccfb631c68de42d5ea0d1c26242b81aa905c7f58acf2b2b6a7473918a968b1f",
   "independently_documented_cash_market_closures": [
     {
       "market": "上市",

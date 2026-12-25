@@ -2,33 +2,43 @@
   "version": "2.4B",
   "status": "ok",
   "note_status": "ok表示稽核成功產出，不代表通過嚴格回測",
-  "generated_at_taipei": "2026-12-25T01:18:11+08:00",
-  "audited_snapshot_id": "20261224T171809406796Z-run51632408029-attempt1",
-  "first_seen_snapshot_id": "20261224T171809406796Z-run51632408029-attempt1",
-  "signal_first_observed_at_utc": "2026-12-24T17:18:09.406796Z",
+  "generated_at_taipei": "2026-12-26T01:15:01+08:00",
+  "audited_snapshot_id": "20261225T171458917393Z-run51820129906-attempt1",
+  "first_seen_snapshot_id": "20261225T171458917393Z-run51820129906-attempt1",
+  "signal_first_observed_at_utc": "2026-12-25T17:14:58.917393Z",
   "audited_source_dates": [
     "2026-12-24"
   ],
-  "snapshot_index_total": 171,
-  "unique_signal_fingerprints": 53,
+  "snapshot_index_total": 172,
+  "unique_signal_fingerprints": 54,
   "repeated_signal_snapshots": 118,
   "snapshot_integrity": "indexed_sha256_and_archived_source_hashes_verified",
-  "candidate_rows": 74,
-  "eligible_ranked": 61,
+  "candidate_rows": 81,
+  "eligible_ranked": 69,
   "forward_observation_status_counts": {
-    "可前瞻觀察_仍需來源核實": 61,
-    "不列入_非有效排名": 13
+    "可前瞻觀察_仍需來源核實": 67,
+    "不列入_非有效排名": 12,
+    "暫緩_資料須核對": 2
   },
   "strict_historical_backtest_eligible": 0,
-  "manual_holder_anomaly_count": 0,
-  "manual_holder_anomalies": [],
+  "manual_holder_anomaly_count": 2,
+  "manual_holder_anomalies": [
+    {
+      "stock_id": "5388",
+      "stock_name": "中磊"
+    },
+    {
+      "stock_id": "6285",
+      "stock_name": "啟碁"
+    }
+  ],
   "flow_arithmetic_status_counts": {
-    "五日算術核對一致": 61,
-    "未排名_不核對": 13
+    "五日算術核對一致": 69,
+    "未排名_不核對": 12
   },
   "holder_arithmetic_status_counts": {
-    "四週算術核對一致_公布時間未確認": 61,
-    "未排名_不核對": 13
+    "四週算術核對一致_公布時間未確認": 69,
+    "未排名_不核對": 12
   },
   "source_time_metadata": {
     "official_price_day": "日期已知，官方精確發布時間未逐日核對",

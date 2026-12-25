@@ -1,28 +1,30 @@
 {
   "version": "2.2.1",
   "asof": "2026-12-24",
-  "created_at_taipei": "2026-12-25T01:16:46+08:00",
+  "created_at_taipei": "2026-12-26T01:14:22+08:00",
   "notes": "下載空值與市場休市分別紀錄；歷史TDCC來源為非官方鏡像，非集保直接提供歷史API。",
   "market_history": {
     "twse": {
-      "attempted_days": 2,
-      "new_rows": 2116,
+      "attempted_days": 0,
+      "new_rows": 0,
       "no_data_days": [],
       "errors": [],
-      "status": "ok"
+      "status": "no_new_data"
     },
     "tpex": {
-      "attempted_days": 2,
-      "new_rows": 1505,
+      "attempted_days": 0,
+      "new_rows": 0,
       "no_data_days": [],
       "errors": [],
-      "status": "ok"
+      "status": "no_new_data"
     }
   },
   "tdcc_archive": {
     "mode": "unofficial_mirror",
-    "new_weeks": [],
-    "new_rows": 0,
+    "new_weeks": [
+      "2026-12-24"
+    ],
+    "new_rows": 2995,
     "errors": [],
     "repository": "https://github.com/wirelessr/tdcc-opendata-archive"
   },
@@ -30,36 +32,36 @@
     "8064": {
       "flow_dates": 79,
       "latest_flow": "2026-12-24",
-      "holder_weeks": 21,
-      "latest_holder": "2026-12-18",
+      "holder_weeks": 22,
+      "latest_holder": "2026-12-24",
       "ready_for_5d_flow": true,
       "ready_for_4w_holder": true
     },
     "3533": {
       "flow_dates": 79,
       "latest_flow": "2026-12-24",
-      "holder_weeks": 21,
-      "latest_holder": "2026-12-18",
+      "holder_weeks": 22,
+      "latest_holder": "2026-12-24",
       "ready_for_5d_flow": true,
       "ready_for_4w_holder": true
     },
     "2330": {
       "flow_dates": 79,
       "latest_flow": "2026-12-24",
-      "holder_weeks": 21,
-      "latest_holder": "2026-12-18",
+      "holder_weeks": 22,
+      "latest_holder": "2026-12-24",
       "ready_for_5d_flow": true,
       "ready_for_4w_holder": true
     },
     "2345": {
       "flow_dates": 79,
       "latest_flow": "2026-12-24",
-      "holder_weeks": 21,
-      "latest_holder": "2026-12-18",
+      "holder_weeks": 22,
+      "latest_holder": "2026-12-24",
       "ready_for_5d_flow": true,
       "ready_for_4w_holder": true
     }
   },
   "flow_history_rows": 146386,
-  "holder_history_rows": 62308
+  "holder_history_rows": 65303
 }

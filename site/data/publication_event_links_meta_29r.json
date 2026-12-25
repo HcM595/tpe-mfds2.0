@@ -2,11 +2,11 @@
   "version": "2.9R",
   "reviewed_factor_rows": 5874,
   "unique_stocks": 1958,
-  "archived_events": 8696,
+  "archived_events": 8934,
   "subject_categories": {
-    "other_corporate_disclosure": 2652,
-    "general_financial_statement_topic": 1666,
-    "unclassified_material_event": 4292,
+    "other_corporate_disclosure": 2735,
+    "general_financial_statement_topic": 1667,
+    "unclassified_material_event": 4446,
     "explicit_monthly_revenue_topic": 86
   },
   "subject_only_candidate_links": 85,

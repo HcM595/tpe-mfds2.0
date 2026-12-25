@@ -1,40 +1,40 @@
 {
   "version": "2.4C",
   "status": "ok",
-  "generated_at_taipei": "2026-12-25T01:18:46+08:00",
-  "latest_audited_snapshot_id": "20261224T171809406796Z-run51632408029-attempt1",
-  "latest_signal_first_observed_at_utc": "2026-12-24T17:18:09.406796Z",
-  "latest_cohort_id": "cohort-5d8b93c30ef4a4fdc115a650",
+  "generated_at_taipei": "2026-12-26T01:15:15+08:00",
+  "latest_audited_snapshot_id": "20261225T171458917393Z-run51820129906-attempt1",
+  "latest_signal_first_observed_at_utc": "2026-12-25T17:14:58.917393Z",
+  "latest_cohort_id": "cohort-22bd4630795d679368ff9275",
   "new_cohort_created": true,
-  "cohorts_total": 53,
-  "latest_cohort_registered_at_utc": "2026-12-24T17:18:46.352731Z",
-  "latest_cohort_qualified": 61,
-  "observation_rows_all_cohorts": 3237,
-  "observation_eligible_rows_all_cohorts": 2813,
-  "data_quality_isolated_rows": 424,
+  "cohorts_total": 54,
+  "latest_cohort_registered_at_utc": "2026-12-25T17:15:15.843431Z",
+  "latest_cohort_qualified": 67,
+  "observation_rows_all_cohorts": 3318,
+  "observation_eligible_rows_all_cohorts": 2880,
+  "data_quality_isolated_rows": 438,
   "market_classification_conflicts": 0,
-  "unique_signal_fingerprints_in_archive": 53,
+  "unique_signal_fingerprints_in_archive": 54,
   "repeat_signal_snapshots": 118,
   "horizon_status_counts": {
     "10": {
       "觀察期已走完_報酬尚未驗證": 2246,
-      "不列入_非有效排名": 395,
-      "暫緩_異常待核實": 29,
+      "不列入_非有效排名": 407,
+      "暫緩_異常待核實": 31,
       "觀察中_無績效": 506,
-      "等待參考交易日": 61
+      "等待參考交易日": 128
     },
     "20": {
       "觀察期已走完_報酬尚未驗證": 1806,
-      "不列入_非有效排名": 395,
-      "暫緩_異常待核實": 29,
+      "不列入_非有效排名": 407,
+      "暫緩_異常待核實": 31,
       "觀察中_無績效": 946,
-      "等待參考交易日": 61
+      "等待參考交易日": 128
     },
     "60": {
       "觀察中_無績效": 2752,
-      "不列入_非有效排名": 395,
-      "暫緩_異常待核實": 29,
-      "等待參考交易日": 61
+      "不列入_非有效排名": 407,
+      "暫緩_異常待核實": 31,
+      "等待參考交易日": 128
     }
   },
   "calendar_validation_version": "2.4D",

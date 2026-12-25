@@ -1,9 +1,9 @@
 {
   "version": "3.0Q",
-  "generated_at_utc": "2026-12-24T17:18:49.421824Z",
+  "generated_at_utc": "2026-12-25T17:15:20.394335Z",
   "status": "verified_raw_archives_model_blocked",
   "source_index": "signal_archive_index.json",
-  "snapshots_in_index": 171,
+  "snapshots_in_index": 172,
   "unique_first_captured_price_sessions": 42,
   "first_price_session": "2026-10-21",
   "last_price_session": "2026-12-24",

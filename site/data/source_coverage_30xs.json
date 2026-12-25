@@ -1,6 +1,6 @@
 {
   "version": "3.0X-S",
-  "built_at_utc": "2026-12-24T17:20:56.220333+00:00",
+  "built_at_utc": "2026-12-25T17:17:04.630121+00:00",
   "source_snapshot_schema": "3.0E",
   "sources": [
     {
@@ -15,17 +15,17 @@
     {
       "key": "chip",
       "path": "data/chip_signals.csv",
-      "rows": 2999,
-      "unique_stocks": 2999,
+      "rows": 3000,
+      "unique_stocks": 3000,
       "asof_min": "2026-09-08",
       "asof_max": "2026-12-24",
-      "missing_asof": 1006
+      "missing_asof": 1007
     },
     {
       "key": "tech",
       "path": "data/tech_crosscheck.csv",
-      "rows": 74,
-      "unique_stocks": 74,
+      "rows": 81,
+      "unique_stocks": 81,
       "asof_min": "2026-12-24",
       "asof_max": "2026-12-24",
       "missing_asof": 0
@@ -33,8 +33,8 @@
     {
       "key": "industry",
       "path": "data/industry_relative_28c.csv",
-      "rows": 1957,
-      "unique_stocks": 1957,
+      "rows": 1958,
+      "unique_stocks": 1958,
       "asof_min": "2026-12-24",
       "asof_max": "2026-12-24",
       "missing_asof": 0
@@ -42,8 +42,8 @@
     {
       "key": "risk",
       "path": "data/risk_observations_28d.csv",
-      "rows": 1957,
-      "unique_stocks": 1957,
+      "rows": 1958,
+      "unique_stocks": 1958,
       "asof_min": "2026-12-24",
       "asof_max": "2026-12-24",
       "missing_asof": 0
@@ -51,9 +51,9 @@
     {
       "key": "valuation",
       "path": "data/f2_valuation_29e.csv",
-      "rows": 1989,
-      "unique_stocks": 1989,
-      "asof_min": "2026-12-23",
+      "rows": 1990,
+      "unique_stocks": 1990,
+      "asof_min": "2026-12-24",
       "asof_max": "2026-12-24",
       "missing_asof": 0
     },

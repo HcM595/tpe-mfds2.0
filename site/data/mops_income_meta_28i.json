@@ -1,6 +1,6 @@
 {
   "version": "2.8I",
-  "generated_at_taipei": "2026-12-25T01:19:39+08:00",
+  "generated_at_taipei": "2026-12-26T01:16:07+08:00",
   "observations": 568,
   "checked": 15,
   "fresh_success": 15,
@@ -33,52 +33,52 @@
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2505": {
+    "2528": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2506": {
+    "2530": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2509": {
+    "2534": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2511": {
+    "2535": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2514": {
+    "2536": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2515": {
+    "2537": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2516": {
+    "2538": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2520": {
+    "2539": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2524": {
+    "2540": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
     },
-    "2527": {
+    "2542": {
       "status": "ok",
       "income_unit_verified": true,
       "period_aligned": true
@@ -1268,34 +1268,34 @@
     "2504": {
       "status": "not_checked_this_run"
     },
-    "2528": {
+    "2505": {
       "status": "not_checked_this_run"
     },
-    "2530": {
+    "2506": {
       "status": "not_checked_this_run"
     },
-    "2534": {
+    "2509": {
       "status": "not_checked_this_run"
     },
-    "2535": {
+    "2511": {
       "status": "not_checked_this_run"
     },
-    "2536": {
+    "2514": {
       "status": "not_checked_this_run"
     },
-    "2537": {
+    "2515": {
       "status": "not_checked_this_run"
     },
-    "2538": {
+    "2516": {
       "status": "not_checked_this_run"
     },
-    "2539": {
+    "2520": {
       "status": "not_checked_this_run"
     },
-    "2540": {
+    "2524": {
       "status": "not_checked_this_run"
     },
-    "2542": {
+    "2527": {
       "status": "not_checked_this_run"
     },
     "2543": {

@@ -1,12 +1,12 @@
 {
   "version": "2.4E",
   "status": "ok",
-  "generated_at_taipei": "2026-12-25T01:18:47+08:00",
+  "generated_at_taipei": "2026-12-26T01:15:16+08:00",
   "sources": {
     "TWSE": {
       "status": "ok",
       "rows_this_run": 24,
-      "new_source_version_saved": true,
+      "new_source_version_saved": false,
       "latest_sha256": "7b720ee5c3078f66e590d795856bdf0c2e6fad3baa8cd8a1964ab70a059dad9f",
       "source_first_seen_at_utc": "2026-12-24T17:18:47.069225Z",
       "source_url": "https://openapi.twse.com.tw/v1/exchangeReport/TWT48U_ALL",
@@ -15,7 +15,7 @@
     "TPEx": {
       "status": "ok",
       "rows_this_run": 68,
-      "new_source_version_saved": true,
+      "new_source_version_saved": false,
       "latest_sha256": "866d6ae9f547521688463b0fd06f40b5fc9e1d1987733310a1390009ebe2a6bd",
       "source_first_seen_at_utc": "2026-12-24T17:18:47.069225Z",
       "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_exright_prepost",
@@ -23,12 +23,12 @@
     }
   },
   "source_archive_versions_total": 73,
-  "new_archives": 2,
+  "new_archives": 0,
   "rolling_events_ever_seen": 366,
   "event_cash_pending": 13,
   "announced_value_revision_flags": 206,
-  "forward_observation_rows": 3237,
-  "forward_rows_with_any_rolling_notice": 112,
+  "forward_observation_rows": 3318,
+  "forward_rows_with_any_rolling_notice": 116,
   "coverage_scope": "只包含執行本系統後取得的滾動官方預告；歷史空白不能推定無公司行動",
   "historical_corporate_actions_complete": false,
   "adjusted_ohlc_verified": false,
